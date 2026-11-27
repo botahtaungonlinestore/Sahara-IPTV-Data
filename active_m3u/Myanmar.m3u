@@ -1,29 +1,45 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="FortuneTV.mm@SD",FORTUNE TV (720p)
+#EXTINF:-1 tvg-id="FortuneTV.mm@SD" tvg-name="FORTUNE TV" tvg-logo="https://myanmartvchannels.com/channels/fortune.webp" group-title="Myanmar TV",FORTUNE TV
 http://103.215.194.93:8282/hls/fortunetv/vmix.m3u8
-#EXTINF:-1 tvg-id="MRTV.mm@SD",MRTV
+
+#EXTINF:-1 tvg-id="HluttawSD.mm@SD" tvg-name="Hluttaw S & D" tvg-logo="https://myanmartvchannels.com/channels/hluttaw.webp" group-title="Myanmar TV",Hluttaw S & D
+https://mrtvott.com/cache/MRTV-HLUTTAW/master.m3u8
+
+#EXTINF:-1 tvg-id="MRTV.mm@SD" tvg-name="MRTV" tvg-logo="https://myanmartvchannels.com/channels/mrtv.webp" group-title="Myanmar TV",MRTV
 https://mrtvott.com/cache/MRTV-HD/master.m3u8
-#EXTINF:-1 tvg-id="MRTVFarmer.mm@SD",MRTV Farmer
+
+#EXTINF:-1 tvg-id="MRTVFarmer.mm@SD" tvg-name="MRTV Farmer" tvg-logo="https://myanmartvchannels.com/channels/farmer.webp" group-title="Myanmar TV",MRTV Farmer
 https://mrtvott.com/cache/MRTV-FARMER/master.m3u8
-#EXTINF:-1 tvg-id="MWD.mm@SD",MWD (720p) [Not 24/7]
+
+#EXTINF:-1 tvg-id="MWD.mm@SD" tvg-name="MWD" group-title="Myanmar TV",MWD (720p)
 http://203.81.84.130/hls/mwd/index.m3u8
-#EXTINF:-1 tvg-id="MWDDocumentary.mm@SD",MWD Documentary [Geo-blocked]
+
+#EXTINF:-1 tvg-id="MWDDocumentary.mm@SD" tvg-name="MWD Documentary" group-title="Myanmar TV",MWD Documentary
 http://203.81.84.130/hls/mwd_document/index.m3u8
-#EXTINF:-1 tvg-id="MWDMovies.mm@SD",MWD Movies [Not 24/7]
+
+#EXTINF:-1 tvg-id="MWDMovies.mm@SD" tvg-name="MWD Movies" group-title="Myanmar TV",MWD Movies
 http://203.81.84.130/hls/mwd_movie/index.m3u8
-#EXTINF:-1 tvg-id="MWDVariety.mm@SD",MWD Variety (720p) [Not 24/7]
+
+#EXTINF:-1 tvg-id="MWDVariety.mm@SD" tvg-name="MWD Variety" group-title="Myanmar TV",MWD Variety
 http://203.81.84.130/hls/mwd_variety/index.m3u8
-#EXTINF:-1 ,MAHAR TV
+
+#EXTINF:-1 tvg-name="MAHAR TV" tvg-logo="https://myanmartvchannels.com/channels/mahar.webp" group-title="Myanmar TV",MAHAR TV
 https://ygncdn.com/live/mahar/720p/chunks.m3u8
-#EXTINF:-1,MAHAR E-Sports
+
+#EXTINF:-1 tvg-name="MAHAR E-Sports" tvg-logo="https://myanmartvchannels.com/channels/maharesports.webp" group-title="Myanmar TV",MAHAR E-Sports
 https://ygncdn.com/live/maharesports/360p/chunks.m3u8
-#EXTINF:-1,TVM
+
+#EXTINF:-1 tvg-name="TVM" tvg-logo="https://myanmartvchannels.com/channels/maharesports.webp" group-title="Myanmar TV",TVM
 http://203.81.84.130/hls/mwd_serie/index.m3u8
-#EXTINF:-1,Light
+
+#EXTINF:-1 tvg-name="Light" group-title="Myanmar TV",Light
 http://203.81.84.130/hls/mwd_family/index.m3u8
-#EXTINF:-1 tvg-name="Channel 7" tvg-logo="" group-title="Myanmar TV",Channel 7
+
+#EXTINF:-1 tvg-name="Channel 7" tvg-logo="https://myanmartvchannels.com/channels/channel7.webp" group-title="Myanmar TV",Channel 7
 https://live.pyoneplay.com/live/01m2sr3kyn6bztz3xk02w3t7pn/index.m3u8
-#EXTINF:-1 tvg-name="MaharBawDi" tvg-logo="" group-title="Myanmar TV",MaharBawDi
+
+#EXTINF:-1 tvg-name="MaharBawDi" tvg-logo="https://myanmartvchannels.com/channels/maharbawdi.webp" group-title="Myanmar TV",MaharBawDi
 https://live.pyoneplay.com/live/01m2tfrqkdceydf6g6f48pdrmn/index.m3u8
-#EXTINF:-1 tvg-name="MRTV-4" tvg-logo="" group-title="Myanmar TV",MRTV-4
+
+#EXTINF:-1 tvg-name="MRTV-4" tvg-logo="https://myanmartvchannels.com/channels/mrtv4.webp" group-title="Myanmar TV",MRTV-4
 https://live.pyoneplay.com/live/01m2sn12yc6v2enx392qj2ekqt/index.m3u8
