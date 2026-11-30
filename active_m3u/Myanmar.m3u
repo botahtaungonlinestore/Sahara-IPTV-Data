@@ -23,9 +23,18 @@ https://ygncdn.com/live/maharesports/360p/chunks.m3u8
 http://203.81.84.130/hls/mwd_serie/index.m3u8
 #EXTINF:-1,Light
 http://203.81.84.130/hls/mwd_family/index.m3u8
+#EXTINF:-1,MRTV NRC HD
+https://mrtvott.com/cache/MRTV-NRC-HD/master.m3u8
+#EXTINF:-1,MRTV Ent HD
+https://mrtvott.com/cache/MRTV-Ent-HD/master.m3u8
+#EXTINF:-1,master
+https://asia.sipradius.net/cache/SEAGames4/master.m3u8
 #EXTINF:-1 tvg-name="Channel 7" group-title="Myanmar TV",Channel 7
 https://live.pyoneplay.com/live/01m2sr3kyn6bztz3xk02w3t7pn/index.m3u8
 #EXTINF:-1 tvg-name="MaharBawDi" group-title="Myanmar TV",MaharBawDi
 https://live.pyoneplay.com/live/01m2tfrqkdceydf6g6f48pdrmn/index.m3u8
 #EXTINF:-1 tvg-name="MRTV-4" group-title="Myanmar TV",MRTV-4
 https://live.pyoneplay.com/live/01m2sn12yc6v2enx392qj2ekqt/index.m3u8
+#EXTINF:-1,MITV
+https://mrtvott.com/1da817f7f839d0b380ff7d45e1ca9503---/cache/MITV/m3u8/cache_MITV_m3u8_hls_m3u8_MITV-TS-M.m3u8
+
