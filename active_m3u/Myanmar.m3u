@@ -37,4 +37,5 @@ https://live.pyoneplay.com/live/01m2tfrqkdceydf6g6f48pdrmn/index.m3u8
 https://live.pyoneplay.com/live/01m2sn12yc6v2enx392qj2ekqt/index.m3u8
 #EXTINF:-1,MITV
 https://mrtvott.com/1da817f7f839d0b380ff7d45e1ca9503---/cache/MITV/m3u8/cache_MITV_m3u8_hls_m3u8_MITV-TS-M.m3u8
-
+#EXTINF:-1,MRTV-Ent-HD
+https://mrtvott.com/1da817f7f839d0b380ff7d45e1ca9503---/cache/MRTV-Ent-HD/m3u8/cache_MRTV-Ent-HD_m3u8_hls_m3u8_MRTV-Ent-HD-TS-M.m3u8
