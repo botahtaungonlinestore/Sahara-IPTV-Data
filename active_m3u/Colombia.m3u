@@ -24,7 +24,7 @@ https://tdcdigital-streams.github.io/iptv/CaliTV.m3u8
 #EXTINF:-1 tvg-id="Canal1.co@SD",Canal 1 (1080p)
 http://190.109.2.92:8000/play/a010/index.m3u8
 #EXTINF:-1 tvg-id="Canal1.co@SD",Canal 1 (720p)
-http://190.61.47.54:8000/play/a00u/index.m3u8
+http://38.134.250.110:8000/play/a014/index.m3u8
 #EXTINF:-1 tvg-id="Canal1.co@SD",Canal 1 (576p)
 http://138.121.15.230:9002/CANAL-UNO/index.m3u8
 #EXTINF:-1 tvg-id="Canal2AlpavisionNeiva.co@SD",Canal 2 Alpavisión Neiva (720p) [Not 24/7]
@@ -37,10 +37,10 @@ https://movil.ejeserver.com/live/canal8tv.m3u8
 https://video.ejeserver.com/live/canal8tv.m3u8
 #EXTINF:-1 tvg-id="Canal9Cosespu.co@SD",Canal 9 Cosespu
 https://video2.lhdserver.es/canal9cosespu/live.m3u8
+#EXTINF:-1 tvg-id="Canal12Valledupar.co@SD",Canal 12 Valledupar (1080p)
+http://181.78.8.199:8000/play/a0e4/index.m3u8
 #EXTINF:-1 tvg-id="CanalCapital.co@SD",Canal Capital (1080p)
 http://138.121.15.230:9002/CANAL-CAPITAL/index.m3u8
-#EXTINF:-1 tvg-id="CanalCapital.co@SD",Canal Capital (720p)
-http://190.61.47.54:8000/play/a00x/index.m3u8
 #EXTINF:-1 tvg-id="CanalCHD.co@SD",Canal CHD
 https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8
 #EXTINF:-1 tvg-id="CanalCineDios.co@SD",Canal Cine Dios
@@ -49,12 +49,8 @@ https://canal.mediaserver.com.co/live/cinedios.m3u8
 http://138.121.15.230:9002/CANAL-CONGRESO/index.m3u8
 #EXTINF:-1 tvg-id="CanalCongreso.co@SD",Canal Congreso (1080p)
 http://181.78.82.130:8000/play/a0s1/index.m3u8
-#EXTINF:-1 tvg-id="CanalDos.co@SD",Canal Dos
-https://stream2.micanal2.tv/hls/canal2.m3u8
 #EXTINF:-1 tvg-id="CanalDos.co@SD",Canal Dos Yopal (720p)
 http://131.221.41.94/hls/canal2.m3u8
-#EXTINF:-1 tvg-id="CanalInstitucional.co@SD",Canal Institucional (1080p)
-http://190.61.47.54:8000/play/a00v/index.m3u8
 #EXTINF:-1 tvg-id="CanalInstitucional.co@SD",Canal Institucional (1080p)
 http://190.109.2.92:8000/play/a00z/index.m3u8
 #EXTINF:-1 tvg-id="CanalInstitucional.co@SD",Canal Institucional (720p)
@@ -74,8 +70,6 @@ https://canal.mediaserver.com.co/live/oracionconson.m3u8
 #EXTINF:-1 tvg-id="CanalRCN.co@SD",Canal RCN (1080p)
 http://38.134.250.110:8000/play/a00i/index.m3u8
 #EXTINF:-1 tvg-id="CanalRCN.co@SD",Canal RCN (1080p)
-http://45.173.231.22:8000/play/a00a/index.m3u8
-#EXTINF:-1 tvg-id="CanalRCN.co@SD",Canal RCN (1080p)
 http://138.121.15.230:9002/RCN/index.m3u8
 #EXTINF:-1 tvg-id="CanalRCN.co@SD",Canal RCN (1080p)
 http://181.78.17.228:8081/RCN-HD/index.m3u8
@@ -85,8 +79,6 @@ http://181.78.79.131:8000/play/a0sc
 http://181.205.130.194:4000/play/a0dl
 #EXTINF:-1 tvg-id="CanalRCN.co@SD",Canal RCN (1080p)
 http://190.60.46.228:8888/play/a04d/index.m3u8
-#EXTINF:-1 tvg-id="CanalRCN.co@SD",Canal RCN (1080p)
-http://190.61.47.54:8000/play/a01f/index.m3u8
 #EXTINF:-1 tvg-id="CanalRCN.co@SD",Canal RCN (1080p)
 http://190.109.2.92:8000/play/a00w/index.m3u8
 #EXTINF:-1 tvg-id="CanalRCN.co@SD",Canal RCN (1080p)
@@ -99,16 +91,14 @@ https://stream.canaltelesantiago.com:8000/play/TELESANTIAGO/index.m3u8
 http://181.78.82.130:8000/play/a0o1/index.m3u8
 #EXTINF:-1 tvg-id="CanalTRO.co@SD",Canal TRO (1080p)
 http://181.78.211.244:8005/play/a08c/index.m3u8
-#EXTINF:-1 tvg-id="CanalTRO.co@SD",Canal TRO (1080p)
-http://190.61.47.54:8000/play/a013/index.m3u8
 #EXTINF:-1 tvg-id="CanalTV3.co@SD",Canal TV3 (720p) [Not 24/7]
 https://streaming.telenetdigital.net.co:8086/canal3tv/stream.m3u8
-#EXTINF:-1 tvg-id="CanalWomtv.co@SD",Canal Womtv (720p)
-https://live.amelbatv.co:81/womtvlive/index.m3u8
 #EXTINF:-1 tvg-id="CanicaTV.co@SD",Canica TV (240p)
 https://stmv4.voxtvhd.com.br/canicatv/canicatv/playlist.m3u8
 #EXTINF:-1 tvg-id="CaracolHD2.co@SD",Caracol HD2 (1080p)
 http://181.78.14.26:4000/play/a00d/index.m3u8
+#EXTINF:-1 tvg-id="CaracolHD2.co@SD",Caracol HD2 (1080p)
+http://181.78.79.131:8000/play/a0uo
 #EXTINF:-1 tvg-id="CaracolHD2.co@SD",Caracol HD2 (1080p)
 http://190.109.2.92:8000/play/a05u/index.m3u8
 #EXTINF:-1 tvg-id="CaracolInternacional.co@SD",Caracol Internacional (1080p)
@@ -116,25 +106,21 @@ http://45.5.117.57:8200/play/a0e9/index.m3u8
 #EXTINF:-1 tvg-id="CaracolInternacional.co@SD",Caracol Internacional (1080p)
 http://45.238.141.222:8000/play/a0oo/index.m3u8
 #EXTINF:-1 tvg-id="CaracolInternacional.co@SD",Caracol Internacional (1080p)
-http://167.249.23.102:8000/play/a0ax/index.m3u8
-#EXTINF:-1 tvg-id="CaracolInternacional.co@SD",Caracol Internacional (1080p)
 http://168.196.127.137:6001/play/a09m/index.m3u8
 #EXTINF:-1 tvg-id="CaracolInternacional.co@SD",Caracol Internacional (1080p)
 http://190.123.76.22:8002/play/a06j/index.m3u8
 #EXTINF:-1 tvg-id="CaracolInternacional.co@SD",Caracol Internacional (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 https://streaming.onnethn.com/CARACOL_INTERNACIONAL/playlist.m3u8
-#EXTINF:-1 tvg-id="CaracolInternacional.co@SD",Caracol Internacional (720p)
-http://200.115.120.1:8000/play/ca067/index.m3u8
 #EXTINF:-1 tvg-id="CaracolInternacional.co@SD",Caracol Internacional (576p)
 http://138.59.177.78:9999/play/a0a8/index.m3u8
+#EXTINF:-1 tvg-id="CaracolTV.co@SD",Caracol TV (1080p)
+http://38.211.118.56:50002/play/a0gq/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co@SD",Caracol TV (1080p)
 http://45.166.93.156:9999/play/a0f5/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co@SD",Caracol TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 http://45.173.12.70:8000/play/a0f9
-#EXTINF:-1 tvg-id="CaracolTV.co@SD",Caracol TV (1080p)
-http://45.173.231.22:8000/play/a009/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co@SD",Caracol TV (1080p)
 http://45.188.229.33:8000/play/a0vh/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co@SD",Caracol TV (1080p)
@@ -143,8 +129,6 @@ http://45.188.229.33:8000/play/a1iq/index.m3u8
 http://45.226.205.96:48000/play/a0ad/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co@SD",Caracol TV (1080p)
 http://138.121.15.230:9002/CARACOL/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD",Caracol TV (1080p)
-http://167.249.23.102:8000/play/a0i1/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co@SD",Caracol TV (1080p)
 http://167.250.223.26:9998/play/a05e/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co@SD",Caracol TV (1080p)
@@ -182,11 +166,11 @@ http://181.205.130.194:4000/play/a0dz
 #EXTINF:-1 tvg-id="CaracolTV.co@SD",Caracol TV (1080p)
 http://181.225.190.242:8000/play/a00q
 #EXTINF:-1 tvg-id="CaracolTV.co@SD",Caracol TV (1080p)
+http://186.148.182.83:8000/play/a0al/index.m3u8
+#EXTINF:-1 tvg-id="CaracolTV.co@SD",Caracol TV (1080p)
 http://190.60.46.228:8888/play/a04c/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co@SD",Caracol TV (1080p)
 http://190.61.42.218:9000/play/a09n/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD",Caracol TV (1080p)
-http://190.61.47.54:8000/play/a01e/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co@SD",Caracol TV (1080p)
 http://190.109.2.92:8000/play/a00q/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co@SD",Caracol TV (1080p)
@@ -195,8 +179,6 @@ http://190.121.140.222:8081/CARACOL/index.m3u8
 http://200.59.191.177:8000/play/a001/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co@SD",Caracol TV (1080p)
 http://200.115.96.61:9090/play/a0jk/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co@SD",Caracol TV (1080p)
-http://200.115.120.1:8000/play/ca070/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co@SD",Caracol TV (1080p)
 http://200.122.232.149:8000/play/a020/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co@SD",Caracol TV (1080p)
@@ -233,14 +215,16 @@ http://181.78.21.38:8000/play/a040/index.m3u8
 https://movil.ejeserver.com/live/elmundodelcampo.m3u8
 #EXTINF:-1 tvg-id="EnlaceTelevision.co@SD",Enlace Television (1080p)
 http://181.78.12.119:16123/play/ch33/index.m3u8
+#EXTINF:-1 tvg-id="ESPN5LatinAmerica.us@South",ESPN 5 Latin America (1080p)
+http://181.78.12.119:16123/play/ch19/index.m3u8
 #EXTINF:-1 tvg-id="FiestaTV.co@SD",Fiesta TV
 https://panelvideo1.intermediahost.co:3286/live/ruzfpkqklive.m3u8
 #EXTINF:-1 tvg-id="FrecuenciaFTV.co@SD",Frecuencia F TV (1080p)
 https://tv.frecuenciaf.com/live/envivo_1080p4000kbs/index.m3u8
 #EXTINF:-1 tvg-id="HogarTV.co@SD",Hogar TV (1080p)
 http://181.78.211.244:8005/play/a06w/index.m3u8
-#EXTINF:-1 tvg-id="HogarTV.co@SD",Hogar TV (1080p)
-http://190.61.47.54:8000/play/a01n/index.m3u8
+#EXTINF:-1 tvg-id="HuilaTV.co@SD",Huila TV (1080p)
+https://server.asilivehd.com:3333/live/huilatvlive.m3u8
 #EXTINF:-1 tvg-id="KaluTV.co@SD",Kalu TV (1080p)
 https://tv.kaludecolombia.com/memfs/d71c0104-4752-4690-bdbf-19aa849da6c4.m3u8
 #EXTINF:-1 tvg-id="LaKalle.co@SD",La Kalle (720p)
@@ -274,8 +258,6 @@ http://181.224.200.5:2277/play/a026/index.m3u8
 #EXTINF:-1 tvg-id="NTN24.co@SD",NTN24 (576p)
 http://181.78.8.199:8000/play/a0a6/index.m3u8
 #EXTINF:-1 tvg-id="NuestraTeleInternacional.co@SD",Nuestra Tele Internacional (1080p)
-http://45.173.231.22:8000/play/a0cr/index.m3u8
-#EXTINF:-1 tvg-id="NuestraTeleInternacional.co@SD",Nuestra Tele Internacional (1080p)
 https://stream1.bitred.cl/nuestra-tele/index.m3u8
 #EXTINF:-1 tvg-id="NuestraTeleInternacional.co@SD",Nuestra Tele Internacional (720p)
 http://170.238.200.199/nuestra-tele/index.m3u8
@@ -283,10 +265,12 @@ http://170.238.200.199/nuestra-tele/index.m3u8
 http://181.78.8.199:8000/play/a0a8/index.m3u8
 #EXTINF:-1 tvg-id="OasisTV.co@SD",Oasis TV (720p) [Not 24/7]
 https://5e85d90130e77.streamlock.net/6020/6020/playlist.m3u8
-#EXTINF:-1 tvg-id="OrigenChannel.co@SD",Origen Channel (1080p) [Geo-blocked]
-https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8
+#EXTINF:-1 tvg-id="PancheTelevision.co@SD",Panche Television
+https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8
 #EXTINF:-1 tvg-id="ParrandaVallenata.co@SD",Parranda Vallenata (720p)
 https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8
+#EXTINF:-1 tvg-id="RadiolaTV.co@SD",Radiola TV (1080p)
+http://158.172.217.18:8000/play/a01k/index.m3u8
 #EXTINF:-1 tvg-id="RanchenatoTV.co@SD",Ranchenato TV (1080p)
 http://181.78.12.119:16123/play/ch15/index.m3u8
 #EXTINF:-1 tvg-id="RCNHD2.co@SD",RCN HD2 (1080p)
@@ -320,8 +304,6 @@ https://eu1.servers10.com:8081/8090/index.m3u8
 http://38.134.250.110:8000/play/a01p/index.m3u8
 #EXTINF:-1 tvg-id="RumbaTV.co@SD",Rumba TV (1080p)
 http://186.148.196.100:8000/play/a02h
-#EXTINF:-1 tvg-id="RumbaTV.co@SD",Rumba TV (1080p)
-http://190.61.47.54:8000/play/a01l/index.m3u8
 #EXTINF:-1 tvg-id="RumbaTV.co@SD",Rumba TV (720p)
 http://190.124.20.69/RumbaTV/index.m3u8
 #EXTINF:-1 tvg-id="SalsaGordaTelevision.co@SD",Salsa Gorda Television (1080p)
@@ -331,11 +313,9 @@ https://tv3.bitstreaming.net:3540/live/santeltvlive.m3u8
 #EXTINF:-1 tvg-id="SenalColombia.co@SD",Senal Colombia (1080p)
 http://138.121.15.230:9002/SENAL-COLOMBIA/index.m3u8
 #EXTINF:-1 tvg-id="SenalColombia.co@SD",Senal Colombia (720p)
-http://190.61.47.54:8000/play/a00w/index.m3u8
-#EXTINF:-1 tvg-id="SenalColombia.co@SD",Senal Colombia (720p)
 https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="StarChannel.co@SD",Star Channel (1080p)
-http://190.61.47.54:8000/play/a035/index.m3u8
+#EXTINF:-1 tvg-id="SoonaTV.co@SD",Soona TV
+https://vs20.live.opencaster.com/soonatv_a1a564a9/index.m3u8
 #EXTINF:-1 tvg-id="StreamForce360.co@Main",StreamForce 360 (1080p)
 https://sistemastr.tropicalmoonmedia.com/live/9E495C5FDA503D7F71037F2D2C5D3FA3/16.m3u8
 #EXTINF:-1 tvg-id="SupermusicaTV.co@SD",Supermúsica TV (720p)
@@ -352,10 +332,8 @@ http://181.78.82.130:8000/play/a0rs/index.m3u8
 http://181.78.211.244:8005/play/a07y/index.m3u8
 #EXTINF:-1 tvg-id="Teleantioquia.co@SD",Teleantioquia (1080p)
 http://190.60.46.228:8888/play/a02r/index.m3u8
-#EXTINF:-1 tvg-id="Teleantioquia.co@SD",Teleantioquia (1080p)
-http://190.61.47.54:8000/play/a00z/index.m3u8
-#EXTINF:-1 tvg-id="Teleantioquia.co@SD",Teleantioquia (1080p)
-http://200.115.120.1:8000/play/ca246/index.m3u8
+#EXTINF:-1 tvg-id="Teleantioquia.co@SD",Teleantioquia (720p)
+http://38.134.250.110:8000/play/a012/index.m3u8
 #EXTINF:-1 tvg-id="Telecafe.co@SD",Telecafe (1080p)
 http://138.121.15.230:9002/TELECAFE/index.m3u8
 #EXTINF:-1 tvg-id="Telecafe.co@SD",Telecafe (1080p)
@@ -370,10 +348,8 @@ http://190.60.46.228:8888/play/a02z/index.m3u8
 http://138.121.15.230:9002/TELECARIBE/index.m3u8
 #EXTINF:-1 tvg-id="Telecaribe.co@SD",Telecaribe (1080p)
 http://181.78.82.130:8000/play/a0rt/index.m3u8
-#EXTINF:-1 tvg-id="Telecaribe.co@SD",Telecaribe (1080p)
-http://190.61.47.54:8000/play/a010/index.m3u8
-#EXTINF:-1 tvg-id="Teleislas.co@SD",Teleislas (720p)
-http://190.61.47.54:8000/play/a015/index.m3u8
+#EXTINF:-1 tvg-id="Telecaribe.co@SD",Telecaribe (720p)
+http://38.134.250.110:8000/play/a013/index.m3u8
 #EXTINF:-1 tvg-id="Teleislas.co@SD",Teleislas (576p)
 http://181.78.211.244:8005/play/a08d/index.m3u8
 #EXTINF:-1 tvg-id="Teleislas.co@SD",Teleislas (486p) [Not 24/7]
@@ -388,8 +364,6 @@ http://181.78.211.244:8005/play/a06y/index.m3u8
 http://190.124.20.69/TeleNostalgia/index.m3u8
 #EXTINF:-1 tvg-id="Telepacifico.co@SD",Telepacifico (1080p)
 http://138.121.15.230:9002/TELEPACIFICO/index.m3u8
-#EXTINF:-1 tvg-id="Telepacifico.co@SD",Telepacifico (1080p)
-http://190.61.47.54:8000/play/a011/index.m3u8
 #EXTINF:-1 tvg-id="Telepacifico.co@SD",Telepacifico (1080p) [Geo-blocked]
 https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC021/040/playlist.m3u8
 #EXTINF:-1 tvg-id="Telepacifico.co@SD",Telepacífico (1080p) [Geo-blocked]
@@ -404,8 +378,6 @@ https://5bf8041cb3fed.streamlock.net/TUUNIVERSOTV/TUUNIVERSOTV/playlist.m3u8
 https://live.amelbatv.co:81/teleopita/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="TVGolfoUraba.co@SD",TV Golfo Uraba
 https://stmv7.voxtvhd.com.br/golfo/golfo/playlist.m3u8
-#EXTINF:-1 tvg-id="TVAgro.co@SD",TVAgro (1080p)
-http://190.61.47.54:8000/play/a01k/index.m3u8
 #EXTINF:-1 tvg-id="TVAgro.co@SD",TVAgro (720p)
 http://181.78.211.244:8005/play/a06z/index.m3u8
 #EXTINF:-1 tvg-id="UMCTV.co@SD",UMC TV (720p)
@@ -414,8 +386,6 @@ https://streaming5.globalhostla.com/rtplive/unamirad/playlist.m3u8
 http://138.121.15.230:9002/WIN-SPORT/index.m3u8
 #EXTINF:-1 tvg-id="WinSports.co@SD",Win Sports (1080p)
 http://181.78.12.119:16123/play/ch18/index.m3u8
-#EXTINF:-1 tvg-id="WinPlusFutbol.co@SD",Win+ Futbol (1080p)
-http://181.78.12.119:16123/play/ch19/index.m3u8
 #EXTINF:-1 tvg-id="WinPlusFutbol.co@SD",Win+ Futbol (1080p)
 http://190.61.42.218:9000/play/a01s/index.m3u8
 #EXTINF:-1 tvg-id="Zoom.co@SD",Zoom (1080p)

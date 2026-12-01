@@ -1,17 +1,17 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="RTDocumentary.ru@Russian",RT Documentary Russian
+#EXTINF:-1 tvg-id="RTDocumentary.ru@Russian",RT Documentary Russian (720p)
 https://streaming.thestream.cyou/live/554.m3u8
-#EXTINF:-1 tvg-id="Domkino.ru@SD",Дом Кино
+#EXTINF:-1 tvg-id="Domkino.ru@SD",Дом Кино (576p)
 https://streaming.thestream.cyou/live/44.m3u8
-#EXTINF:-1 tvg-id="ZaTV.ru@SD",За!ТВ
+#EXTINF:-1 tvg-id="ZaTV.ru@SD",За!ТВ (576p)
 https://streaming.televizor-24-tochka.ru/live/25.m3u8
-#EXTINF:-1 tvg-id="Zvezda.ru@SD",Звезда
+#EXTINF:-1 tvg-id="Zvezda.ru@SD",Звезда (576p)
 https://streaming.televizor-24-tochka.ru/live/748.m3u8
-#EXTINF:-1 tvg-id="Carousel.ru@SD",Карусель
+#EXTINF:-1 tvg-id="Carousel.ru@SD",Карусель (576p)
 https://streaming.televizor-24-tochka.ru/live/232.m3u8
-#EXTINF:-1 tvg-id="Crimea24.ru@SD",Крым 24
+#EXTINF:-1 tvg-id="Crimea24.ru@SD",Крым 24 (576p)
 https://streaming.televizor-24-tochka.ru/live/28.m3u8
-#EXTINF:-1 tvg-id="Lugansk24.ua@SD",Луганск 24
+#EXTINF:-1 tvg-id="Lugansk24.ua@SD",Луганск 24 (576p)
 https://streaming.televizor-24-tochka.ru/live/29.m3u8
 #EXTINF:-1 tvg-id="MuzTV.ru@SD",МузТВ (576p)
 https://streaming.televizor-24-tochka.ru/live/618.m3u8
@@ -27,9 +27,9 @@ https://streaming.thestream.cyou/live/43.m3u8
 https://streaming.televizor-24-tochka.ru/live/30.m3u8
 #EXTINF:-1 tvg-id="RTRPlaneta.ru@Asia",Россия-РТР (576p)
 https://streaming.televizor-24-tochka.ru/live/211.m3u8
-#EXTINF:-1 tvg-id="STS.ru@SD",СТС
+#EXTINF:-1 tvg-id="STS.ru@SD",СТС (576p)
 https://streaming.televizor-24-tochka.ru/live/296.m3u8
-#EXTINF:-1 tvg-id="Tavriya.ru@SD",Таврия
+#EXTINF:-1 tvg-id="Tavriya.ru@SD",Таврия (576p)
 https://streaming.televizor-24-tochka.ru/live/24.m3u8
-#EXTINF:-1 tvg-id="TNT.ru@SD",ТНТ
+#EXTINF:-1 tvg-id="TNT.ru@SD",ТНТ (576p)
 https://streaming.televizor-24-tochka.ru/live/38.m3u8

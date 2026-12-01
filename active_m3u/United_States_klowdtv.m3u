@@ -1,4 +1,5 @@
 #EXTM3U
+#EXTM3U x-tvg-url="https://epg.kanya.io/us/guide.xml.gz"
 #EXTINF:-1 tvg-id="",Action Hollywood Movies (720p) [Geo-blocked]
 https://actionhollywood-klowdtv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="",Adrenaline+ (720p)
@@ -45,6 +46,8 @@ https://a-cdn.klowdtv.com/live2/fite247_720p/playlist.m3u8
 https://a-cdn.klowdtv.com/live2/france24_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="France24.fr@Spanish",France 24 Espanol (720p)
 https://a-cdn.klowdtv.com/live2/france24sp_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="",FaithNFreedomTV (720p)
+https://a-cdn.klowdtv.com/live3/fnf_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="FTFSports.us@SD",FTF Sports (720p)
 https://a-cdn.klowdtv.com/live2/ftf_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="FunRoads.us@SD",Fun Roads TV (720p)
@@ -103,6 +106,8 @@ https://a-cdn.klowdtv.com/live1/oane/playlist.m3u8
 https://a-cdn.klowdtv.com/live3/onpatrol_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="PetsTV.us@SD",Pets.TV (720p)
 https://a-cdn.klowdtv.com/live2/petstv_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="PursuitChannel.us@SD",Pursuit Channel (720p)
+https://a-cdn.klowdtv.com/live3/pursuit_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="QVC.us@SD",QVC Live (720p) [Not 24/7]
 https://a-cdn.klowdtv.com/live2/qvclive_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="RealAmericasVoice.us@SD",Real America's Voice (720p)
@@ -113,6 +118,8 @@ https://a-cdn.klowdtv.com/live3/realcrimeuncovered_720p/playlist.m3u8
 https://a-cdn.klowdtv.com/live2/recipetv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="TheFirstTV.us@SD",Redseat The First (720p)
 https://a-cdn.klowdtv.com/live2/thefirst_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="Reelz.us@SD",Reelz (720p)
+https://a-cdn.klowdtv.com/live2/reelz_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="ReelzFamousInfamous.us@HD",Reelz Famous & Infamous (720p)
 https://a-cdn.klowdtv.com/live3/famousandinfamous_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="RightNowTV.us@SD",RightNow TV (720p)
@@ -157,11 +164,11 @@ https://a-cdn.klowdtv.com/live3/usatoday_720p/playlist.m3u8
 https://a-cdn.klowdtv.com/live3/valuetainment_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="WeatherNation.us@SD",WeatherNation TV (720p)
 https://a-cdn.klowdtv.com/live3/weathernation_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="",wedotv Amor (720p)
+#EXTINF:-1 tvg-id="wedotvAmor.ch@INT",wedotv Amor (720p)
 https://a-cdn.klowdtv.com/live3/amor_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="",wedotv Big Stories (720p)
+#EXTINF:-1 tvg-id="wedotvBigStories.ch@INT",wedotv Big Stories (720p)
 https://a-cdn.klowdtv.com/live3/bigstories_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="",wedotv Cars (720p)
+#EXTINF:-1 tvg-id="wedotvCars.ch@INT",wedotv Cars (720p)
 https://a-cdn.klowdtv.com/live3/cars_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="",Western Bound (720p)
 https://a-cdn.klowdtv.com/live3/westernbound_720p/playlist.m3u8

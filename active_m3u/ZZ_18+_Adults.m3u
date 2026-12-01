@@ -3,18 +3,6 @@
 https://api.alpaca.t62a.com/hls/9108/stream0.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/WlrcyMe.png" group-title="Mature",Miami TV Jenny Live
 http://59ec5453559f0.streamlock.net:1935/JennyLive/JennyLive/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://vivaespaña.tv/user/live-tv/miamitv-latino/31" group-title="Mature",MIAMI TV - USA (+18) | HD
-https://59ec5453559f0.streamlock.net/miamitv/smil:WEB/playlist.m3u8
-#EXTINF:-1 tvg-logo=" tvg-name=" group-title="Mature",TV Adultos Blonde (+18) | HD
-http://cdn.adultiptv.net/blonde.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-logo=" tvg-name=" group-title="Mature",TV Adultos Brunette (+18) | HD
-http://cdn.adultiptv.net/brunette.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-logo=" tvg-name=" group-title="Mature",TV Adultos Latina (+18) | HD
-http://cdn.adultiptv.net/latina.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-logo=" tvg-name=" group-title="Mature",TV Adultos Live Cams (+18) | HD
-http://cdn.adultiptv.net/livecams.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-logo=" tvg-name=" group-title="Mature",TV Adultos POV (+18) | HD
-http://cdn.adultiptv.net/pov.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-logo="" group-title="Mature",MyCamTV Arab Girls
 http://live.mycamtv.com/arab.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Mature",MyCamTV Asian Girls
@@ -89,8 +77,6 @@ https://dash3.antik.sk/stream/hisi_pure_babes/playlist_cbcs.mpd
 https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-RU/babestation_ac8408cd.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Z7trxue.png" group-title="Mature",BabesTV 1
 https://cdn4.skygo.mn/live/disk1/Babes/HLSv3-FTA/Babes-avc1_3000000=8-mp4a_256000_eng=7.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ea9jGx1.png" group-title="Mature",Banana HD
-http://125.227.210.55:1009/VideoInput/play.ts
 #EXTINF:-1 tvg-logo="https://www.supernovabih.ba/wp-content/uploads/2022/07/TV_bang-u.png" group-title="Mature",Bang U
 https://dash3.antik.sk/stream/hisi_bang_u/playlist_cbcs.mpd
 #EXTINF:-1 tvg-logo="" group-title="Mature",Barely Legal
@@ -141,6 +127,8 @@ https://live.adultiptv.net/latina.m3u8
 https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-RU/leo_tv_gold_af4881a8.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Mature",Leo TV HD
 http://88.212.7.11/live/test_leo_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Mature",LittleAdult
+https://12156.vod.redtraffic.xyz/ph579ab5f587c18/play.m3u8
 #EXTINF:-1 tvg-logo="http://epg.it999.ru/img/3200.png" group-title="Mature",Live Cams
 http://live.redtraffic.xyz/livecams.m3u8
 #EXTINF:-1 tvg-logo="https://adultiptv.net/livecams/image.php?id=sc_142891067" group-title="Mature",Manami_18+
@@ -213,6 +201,68 @@ https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-RU/sting
 http://tvpremiumhd.club/lista-gratuita/120113/on/live.php?id=cdn.adultiptv.net/livecams.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Mature",Viki (1080p) [Not 24/7]
 https://allanf181.github.io/adaptive-streams/streams/kr/Viki.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/png/clarosports.png" group-title="Mature",vod10
+http://t33.cdn2020.com/video/m3u8/2025/11/09/cf23ca37/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/png/clarosports.png" group-title="Mature",vod11
+http://t33.cdn2020.com/video/m3u8/2025/11/10/64732aef/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/png/clarosports.png" group-title="Mature",vod12
+http://t33.cdn2020.com/video/m3u8/2025/11/10/d0e7afd7/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/png/clarosports.png" group-title="Mature",vod13
+http://t33.cdn2020.com/video/m3u8/2025/11/11/eeb831ad/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/png/clarosports.png" group-title="Mature",vod14
+http://t33.cdn2020.com/video/m3u8/2025/11/11/4a93ab3e/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/png/clarosports.png" group-title="Mature",vod15
+http://t33.cdn2020.com/video/m3u8/2025/11/11/01d9f494/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/png/clarosports.png" group-title="Mature",vod16
+http://t33.cdn2020.com/video/m3u8/2025/11/11/b329edd0/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/png/clarosports.png" group-title="Mature",vod17
+http://t33.cdn2020.com/video/m3u8/2025/11/11/e1e9a833/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/png/clarosports.png" group-title="Mature",vod18
+http://t33.cdn2020.com/video/m3u8/2025/11/11/4f30ccf2/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/png/clarosports.png" group-title="Mature",vod19
+http://t33.cdn2020.com/video/m3u8/2025/11/12/6695b62d/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/png/clarosports.png" group-title="Mature",vod2
+http://t33.cdn2020.com/video/m3u8/2025/11/06/d4925346/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/png/clarosports.png" group-title="Mature",vod20
+http://t33.cdn2020.com/video/m3u8/2025/11/12/3d7dcfe7/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/png/clarosports.png" group-title="Mature",vod21
+http://t33.cdn2020.com/video/m3u8/2025/11/12/d5be1dd2/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/png/clarosports.png" group-title="Mature",vod22
+http://t33.cdn2020.com/video/m3u8/2025/11/12/1be35bc0/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/png/clarosports.png" group-title="Mature",vod23
+http://t33.cdn2020.com/video/m3u8/2025/11/12/63682031/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/png/clarosports.png" group-title="Mature",vod24
+http://t33.cdn2020.com/video/m3u8/2025/11/12/8c0a6253/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/png/clarosports.png" group-title="Mature",vod25
+http://t33.cdn2020.com/video/m3u8/2025/11/13/240c05c9/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/png/clarosports.png" group-title="Mature",vod26
+http://t33.cdn2020.com/video/m3u8/2025/11/13/d35857ec/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/png/clarosports.png" group-title="Mature",vod27
+http://t33.cdn2020.com/video/m3u8/2025/11/07/546905e0/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/png/clarosports.png" group-title="Mature",vod28
+http://t33.cdn2020.com/video/m3u8/2025/11/08/d556eb9b/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/png/clarosports.png" group-title="Mature",vod29
+http://t33.cdn2020.com/video/m3u8/2025/11/11/2a3c84ff/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/png/clarosports.png" group-title="Mature",vod3
+http://t33.cdn2020.com/video/m3u8/2025/11/07/df063af2/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/png/clarosports.png" group-title="Mature",vod30
+http://t33.cdn2020.com/video/m3u8/2025/11/12/0a876f4c/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/png/clarosports.png" group-title="Mature",vod31
+http://t33.cdn2020.com/video/m3u8/2025/11/13/52a69578/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/png/clarosports.png" group-title="Mature",vod32
+http://t33.cdn2020.com/video/m3u8/2025/09/09/25fc50e8/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/png/clarosports.png" group-title="Mature",vod4
+http://t33.cdn2020.com/video/m3u8/2025/11/08/7f1a4081/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/png/clarosports.png" group-title="Mature",vod5
+http://t33.cdn2020.com/video/m3u8/2025/11/08/09565b57/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/png/clarosports.png" group-title="Mature",vod6
+http://t33.cdn2020.com/video/m3u8/2025/11/08/7c7d43f8/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/png/clarosports.png" group-title="Mature",vod7
+http://t33.cdn2020.com/video/m3u8/2025/11/08/bd7df09e/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/png/clarosports.png" group-title="Mature",vod8
+http://t33.cdn2020.com/video/m3u8/2025/11/08/8f313ac6/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/png/clarosports.png" group-title="Mature",vod9
+http://t33.cdn2020.com/video/m3u8/2025/11/08/39ba63a6/index.m3u8
 #EXTINF:-1 tvg-logo="http://belcekiz.com/wp-content/uploads/2018/01/live-cam.png" group-title="Mature",Young Girls
 http://live.mycamtv.com/young.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Mature",Шалун ТВ
@@ -223,8 +273,24 @@ https://vip4.ddyunbo.com/20210208/6LaKp6lZ/index.m3u8
 https://vip4.ddyunbo.com/20210210/IjSENz6s/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Mature",二本01
 https://vip4.ddyunbo.com/20210209/dEzJjeSU/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Mature",操恶魔-Anime 18+
+https://12156.vod.adultiptv.net/ph5798b81ecdc18/play.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Mature",趣味はAdult！
 https://vip2.slbfsl.com/20230312/jA8jWwWn/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Mature",（akaReginaCL-Late Night
+https://6122.vod.redtraffic.xyz/ph59e763c175f91/play.m3u8
+#EXTINF:-1 tvg-logo="https://vivaespaña.tv/user/live-tv/miamitv-latino/31" group-title="Mature",MIAMI TV - USA (+18) | HD
+https://59ec5453559f0.streamlock.net/miamitv/smil:WEB/playlist.m3u8
+#EXTINF:-1 tvg-logo=" tvg-name=" group-title="Mature",TV Adultos Blonde (+18) | HD
+http://cdn.adultiptv.net/blonde.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo=" tvg-name=" group-title="Mature",TV Adultos Brunette (+18) | HD
+http://cdn.adultiptv.net/brunette.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo=" tvg-name=" group-title="Mature",TV Adultos Latina (+18) | HD
+http://cdn.adultiptv.net/latina.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo=" tvg-name=" group-title="Mature",TV Adultos Live Cams (+18) | HD
+http://cdn.adultiptv.net/livecams.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo=" tvg-name=" group-title="Mature",TV Adultos POV (+18) | HD
+http://cdn.adultiptv.net/pov.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-logo="../Channel/Logo/Babes TV.png" group-title="Mature",Babes TV
 http://88.212.7.11/live/test_basbes_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Mature",Dorcel TV HD
