@@ -78,8 +78,6 @@ http://87.120.179.187:8000/play/a010
 http://213.91.179.28:8000/play/a059
 #EXTINF:-1 tvg-id="DSTV.bg@SD",DSTV (614p) [Not 24/7]
 http://46.249.95.140:8081/hls/data.m3u8
-#EXTINF:-1 tvg-id="EKids.bg@SD",EKids (576p)
-http://78.108.244.134:8899/ekids
 #EXTINF:-1 tvg-id="EuronewsBulgaria.bg@SD",Euronews Bulgaria
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a05e
@@ -120,9 +118,6 @@ http://213.91.179.28:8000/play/a05n
 #EXTINF:-1 tvg-id="MovieStar.bg@SD",Movie Star (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://shift03.isp.bg/MovieStar/index.m3u8
-#EXTINF:-1 tvg-id="MovieStar.bg@SD",Movie Star
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
-http://85.14.32.26:8800/udp/239.100.10.160:5000
 #EXTINF:-1 tvg-id="NationalGeographic.bg@SD",National Geographic
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a0ct
@@ -184,9 +179,6 @@ https://shift03.isp.bg/ViasatExplorer_HD/index.m3u8
 #EXTINF:-1 tvg-id="ViasatHistory.bg@SD",Viasat History (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://shift03.isp.bg/ViasatHistory_HD/index.m3u8
-#EXTINF:-1 tvg-id="ViasatKino.ua@Bulgaria",Viasat Kino Bulgaria
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
-http://85.14.32.26:8800/udp/239.100.10.100:5000
 #EXTINF:-1 tvg-id="ViasatNature.bg@SD",Viasat Nature (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://shift03.isp.bg/ViasatNature_HD/index.m3u8
@@ -201,3 +193,7 @@ https://cdn-eu-west-prod-ingest-infra-dacast-com.akamaized.net/df7ffb5d-c132-47c
 http://109.104.223.124/hls/stream1.m3u8
 #EXTINF:-1 tvg-id="TV1.bg@SD",TV 1 (720p) [Geo-blocked]
 https://tv1.cloudcdn.bg/temp/livestream.m3u8
+#EXTINF:-1 tvg-id="MaxOne.bg@SD",Max One
+http://92.247.25.42:11175/
+#EXTINF:-1 tvg-id="BNT1.bg@SD",BNT 1 (720p) [Not 24/7]
+https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI0NzYiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5OF8yM18yMTNfMTYzXzg4ODgiLCJ0cyI6MTc5NjYwMDk5Mjk4OH0

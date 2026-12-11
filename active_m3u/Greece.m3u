@@ -51,8 +51,6 @@ https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8
 #EXTINF:-1 tvg-id="ExtraProNews.gr@SD",Extra ProNews (576p)
 http://62.1.176.18:8888/extra/index.m3u8
-#EXTINF:-1 tvg-id="FarosTV2.gr@SD",Faros TV2 (480p) [Geo-blocked]
-https://s1.cystream.net/live/faros2/playlist.m3u8
 #EXTINF:-1 tvg-id="GnomiTV.gr@SD",Gnomi TV (1080p)
 https://live.streams.ovh:8081/gnomitv/index.m3u8
 #EXTINF:-1 tvg-id="GroovyTV.gr@SD",Groovy TV (360p)
@@ -67,14 +65,10 @@ http://stream.ioniantv.gr:8081/ionian/live/playlist.m3u8
 https://stream.ioniantv.gr/ionian/live_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="KontraChannel.gr@SD",Kontra Channel (1080p)
 https://kontralive.siliconweb.com/live/kontratv/playlist.m3u8
-#EXTINF:-1 tvg-id="KosTV.gr@SD",Kos TV (720p)
-https://eu1.streams.gr:8081/kostv/index.m3u8
 #EXTINF:-1 tvg-id="KritiTV.gr@SD",Kriti TV (1080p)
 https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8
 #EXTINF:-1 tvg-id="LepantoTV.gr@SD",Lepanto TV (1080p)
 https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8
-#EXTINF:-1 tvg-id="MessatidaTV.gr@SD",Messatida TV (720p)
-https://rtmp.streams.ovh:8081/mtv/index.m3u8
 #EXTINF:-1 tvg-id="NaftemporikiTV.gr@HD",Naftemporiki TV (1080p)
 https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8
 #EXTINF:-1 tvg-id="NeaTV.gr@SD",Nea TV (720p)
@@ -139,3 +133,13 @@ https://neon.streams.gr:8081/epsilontv/index.m3u8
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.mpd
 #EXTINF:-1 tvg-id="EuroTV.gr@SD",Euro TV (480p)
 https://183.giatvcdn.com/ssh101/ssh101/eurotvlive/playlist.m3u8
+#EXTINF:-1 tvg-id="Choice.gr@SD",Choice (1080p)
+https://eu1.streams.gr:8081/choicetv/index.m3u8
+#EXTINF:-1 tvg-id="RealMusicTV.gr@SD",Real Music TV (720p)
+https://webtv.topwebhost.gr:3302/stream/play.m3u8
+#EXTINF:-1 tvg-id="PronewsTV.gr@SD",Pronews TV (720p)
+https://pro.free.hr:3887/live/pronewslive.m3u8
+#EXTINF:-1 tvg-id="TVRodopi.gr@SD",TV Rodopi (1080p)
+https://fr.crystalweb.net:1936/tvrodopi/tvrodopi/playlist.m3u8
+#EXTINF:-1 tvg-id="AlfaDramas.gr@SD",Alfa Dramas (720p)
+https://av.hellasnet.tv/rst/alf/index.m3u8

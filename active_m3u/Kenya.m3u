@@ -9,3 +9,9 @@ https://livecdn.premiumfree.tv/afxpstr/K24Backup/index.m3u8
 https://livecdn.live247stream.com/mc/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="MorningCloudTV.ke@SD",Morning Cloud TV (480p)
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_026/Stream/playlist.m3u8
+#EXTINF:-1 tvg-id="YOUNIBMediaTV.ke@SD",YOUNIB Media TV (720p) [Not 24/7]
+https://goliveafrica.media:9998/live/6257fbe7383d6/index.m3u8
+#EXTINF:-1 tvg-id="PPPTV.ke@SD",PPP TV (1080p)
+https://video.pppfan.com/hls/master.m3u8
+#EXTINF:-1 tvg-id="KamemeTV.ke@SD",Kameme TV (1080p)
+https://kamemetv.co.ke/hls/ktv.m3u8

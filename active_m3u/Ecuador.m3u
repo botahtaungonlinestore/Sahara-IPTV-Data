@@ -9,17 +9,11 @@ https://video.makrodigital.com/americaestereoquito/americaestereoquito/playlist.
 https://video.makrodigital.com/americaestereotulcan/americaestereotulcan/playlist.m3u8
 #EXTINF:-1 tvg-id="AntenaUnoRadiovideo.ec@SD",Antena Uno RadioVideo (360p)
 https://tvdatta.com:3578/live/antenaunolive.m3u8
-#EXTINF:-1 tvg-id="Asomavision.ec@SD",Asomavisión (614p)
-https://asomatv.cloud-ip.cc/livestream/stream.m3u8
-#EXTINF:-1 tvg-id="AustralTV.ec@SD",Austral TV (1080p)
-https://stmv3.voxtvhd.com.br/australtv/australtv/playlist.m3u8
 #EXTINF:-1 tvg-id="BacanTeVeo.ec@SD",Bacán Te Veo (360p)
 https://stmv6.voxtvhd.com.br/vacantveo2/vacantveo2/playlist.m3u8
-#EXTINF:-1 tvg-id="CiracuTV.ec@SD",Ciracu TV (720p) [Not 24/7]
-https://cloud37.ecuatel.com/ciracutv/live/manifest.m3u8
 #EXTINF:-1 tvg-id="EcotelTV.ec@SD",Ecotel TV (720p)
 https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8
-#EXTINF:-1 tvg-id="EcuadorTV.ec@SD",Ecuador TV
+#EXTINF:-1 tvg-id="EcuadorTV.ec@SD",Ecuador TV (1080p)
 https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8
 #EXTINF:-1 tvg-id="Ecuavisa.ec@Guayaquil",Ecuavisa Guayaquil (1080p) [Not 24/7]
 https://dai.google.com/linear/hls/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8
@@ -35,12 +29,12 @@ http://181.78.211.244:8000/play/a0a2/index.m3u8
 https://gaviotatv.streamseguro.com:3195/live/gaviotatvlive.m3u8
 #EXTINF:-1 tvg-id="HechosEcuador.ec@SD",Hechos Ecuador (1080p) [Not 24/7]
 https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8
-#EXTINF:-1 tvg-id="IeanJesusEcuador.ec@SD",IeanJesus Ecuador (720p)
-https://cloud37.ecuatel.com/iglesia2020/Stream1/playlist.m3u8
 #EXTINF:-1 tvg-id="InfinitaTV.ec@SD",Infinita TV (1080p)
 https://s2.tvdatta.com:3753/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="LaNuevaRadioTV977.ec@SD",La Nueva Radio TV 97.7 (1080p)
 https://sv72.ecuaradiotv.net/lanuevatv/live/playlist.m3u8
+#EXTINF:-1 tvg-id="LaPerlaRadioTV.ec@SD",La Perla Radio TV (720p) [Not 24/7]
+https://eu1.servers10.com:8081/8068/index.m3u8
 #EXTINF:-1 tvg-id="LatacungaTV.ec@SD",Latacunga TV (360p)
 https://stmv1.voxtvhd.com.br/latacungatv/latacungatv/playlist.m3u8
 #EXTINF:-1 tvg-id="LoretoTV.ec@SD",Loreto TV (720p)
@@ -76,8 +70,6 @@ https://cloudvideo.servers10.com:8081/8154/index.m3u8
 https://eu1.servers10.com:8081/8074/index.m3u8
 #EXTINF:-1 tvg-id="RadioFantastica989FM.ec@SD",Radio Fantástica 98.9 FM (1080p)
 http://190.107.232.9:8082/livestream/stream.m3u8
-#EXTINF:-1 tvg-id="RadioMonumentalTV.ec@SD",Radio Monumental TV (720p) [Not 24/7]
-https://cloud37.ecuatel.com/monumentaltv/live/manifest.m3u8
 #EXTINF:-1 tvg-id="RedTVEVentanas.ec@SD",Red TVE Ventanas (432p)
 https://s2.tvdatta.com:3825/live/redtvelive.m3u8
 #EXTINF:-1 tvg-id="RTRTV.ec@SD",RTRTV (1080p)
@@ -114,7 +106,47 @@ http://45.187.0.19:9090/tvusa/index.m3u8
 https://video.compuwebecuador.com:3323/live/uniandeslive.m3u8
 #EXTINF:-1 tvg-id="UnsionTV.ec@SD",Unsion TV (1080p)
 http://provedores.unsion.tv:8081/srt/1/playlist.m3u8
-#EXTINF:-1 tvg-id="VosyTV.ec@SD",Vos y TV (720p) [Not 24/7]
-https://cloud37.ecuatel.com/vostv/live/manifest.m3u8
 #EXTINF:-1 tvg-id="WuanPlus.ec@SD",Wuan+
 https://7.innovatestream.pe:19360/ecuadortest/ecuadortest.m3u8
+#EXTINF:-1 tvg-id="MagicaTv.ec@SD",Magica Tv (1080p)
+https://magicatv.4pu.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ElCanaldelFutbol.ec@SD",El Canal del Futbol (576p)
+http://186.33.57.100:8000/play/a2bk/index.m3u8
+#EXTINF:-1 tvg-id="EcuadorTV.ec@SD",Ecuador TV (720p)
+http://186.33.57.100:8000/play/a19h/index.m3u8
+#EXTINF:-1 tvg-id="Ecuavisa.ec@Quito",Ecuavisa (1080p)
+http://186.33.57.100:8000/play/a2cl/index.m3u8
+#EXTINF:-1 tvg-id="Gamavision.ec@SD",Gamavision (1080p)
+http://186.33.57.100:8000/play/a19i/index.m3u8
+#EXTINF:-1 tvg-id="RTS.ec@SD",RTS (1080p)
+http://186.33.57.100:8000/play/a19l/index.m3u8
+#EXTINF:-1 tvg-id="RTU.ec@SD",RTU (1080p)
+http://186.33.57.100:8000/play/a22c/index.m3u8
+#EXTINF:-1 tvg-id="TCTelevision.ec@SD",TC Television (1080p)
+http://186.33.57.100:8000/play/a2bd/index.m3u8
+#EXTINF:-1 tvg-id="TCTelevision.ec@SD",TC Television (1080p)
+http://186.33.57.100:8000/play/a2bn/index.m3u8
+#EXTINF:-1 tvg-id="TVC.ec@SD",TVC (1080p)
+http://186.33.57.100:8000/play/a19k/index.m3u8
+#EXTINF:-1 tvg-id="CanalSur.ec@SD",Canal Sur (1080p)
+https://canalsur.streamseguro.com/hls/canalsur-master.m3u8
+#EXTINF:-1 tvg-id="EcuaStereoRadioTV.ec@SD",Ecua Stereo Radio TV (720p)
+https://video.misistemareseller.com:3027/live/ecuastereotvlive.m3u8
+#EXTINF:-1 tvg-id="Nortvision.ec@SD",Nortvision (720p)
+https://server.asilivehd.com/live/nortvisi.m3u8
+#EXTINF:-1 tvg-id="RadioOnlineEC.ec@SD",Radio Online EC (720p)
+https://video.compuwebecuador.com:3672/live/onlineeclive.m3u8
+#EXTINF:-1 tvg-id="RadioRocafuerteTV.ec@SD",Radio Rocafuerte TV (1080p)
+https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8
+#EXTINF:-1 tvg-id="MelRadioTV.ec@SD",Mel Radio TV (720p)
+https://mediacp.zonaradio.net/hls/meltv/meltv.m3u8
+#EXTINF:-1 tvg-id="MajestadTelevision.ec@SD",Majestad Television (720p)
+https://revo2.discovr.now/majestadtv.m3u8
+#EXTINF:-1 tvg-id="MileniumTvi.ec@SD",Milenium Tvi (1080p)
+https://app.viloud.tv/hls/channel/c8984eee3163b175a0c725860f53749d.m3u8
+#EXTINF:-1 tvg-id="ElSolNetworkTV.ec@SD",El Sol Network TV
+https://streamtv.wnetwork.app/elsolnetworktv.m3u8
+#EXTINF:-1 tvg-id="RadioAlegria985FM.ec@SD",Radio Alegria 98.5 FM
+https://video.compuwebecuador.com:3844/stream/play.m3u8
+#EXTINF:-1 tvg-id="UCSGTV.ec@SD",UCSG TV (1080p)
+https://webcato.laouy.win/canal/index.m3u8

@@ -250,8 +250,6 @@ https://dvu7aia8rjlfm.cloudfront.net/master.m3u8
 https://dz05z8iljgvbe.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="",Fireplace Vibes (2160p) [Geo-blocked]
 https://pb-rhq7yj8tne4rm.akamaized.net/Fireplace_4K_SONO20.m3u8
-#EXTINF:-1 tvg-id="",Flipping Nation (720p)
-https://d21mkcgtx2frod.cloudfront.net/v1/aenetworks_flippingnation_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="FilmRiseForensicFiles.us@SD",Forensic Files (720p) [Geo-blocked]
 https://pb-x9qsxrudiq9d2.akamaized.net/webvtt/v1/18584c3f3a2a4df8/88886014/master.m3u8
 #EXTINF:-1 tvg-id="",Forged In Fire (720p) [Geo-blocked]
@@ -472,8 +470,6 @@ https://d3o593mz1glx8d.cloudfront.net/OuterSphere_US.m3u8
 https://dg37ei3o66x3s.cloudfront.net/OutTV_US.m3u8
 #EXTINF:-1 tvg-id="OutsideTV.us@SD",Outside TV (1080p)
 https://desdobebr2wri.cloudfront.net/Outside.m3u8
-#EXTINF:-1 tvg-id="Overtime.us@SD",Overtime (1080p)
-https://d1a8aq6t30gkqj.cloudfront.net/v1/amc_overtime_1/samsungheadend_us/latest/main/hls/playlist_hd.m3u8
 #EXTINF:-1 tvg-id="Pac12Insider.us@SD",Pac 12 Insider (1080p)
 https://pac12-samsungus.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="",Pawn Stars (720p) [Geo-blocked]
@@ -550,12 +546,6 @@ https://pb-syzbb4sicfx4g.akamaized.net/ScrippsNews_US.m3u8
 https://d1p10fe1a9f857.cloudfront.net/Sensical_Jr.m3u8
 #EXTINF:-1 tvg-id="",Sensical Makers (1080p)
 https://d2dxg18pxtlgy0.cloudfront.net/Sensical_Makers.m3u8
-#EXTINF:-1 tvg-id="",Series K Edge (1080p)
-https://d3mznj2vub522l.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="",Series K Heart (1080p)
-https://d28efmnqar6ea8.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="",Series K Legacy (1080p)
-https://d2uvezlpjwbhrx.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="",Shades of Black (1080p) [Geo-blocked]
 https://pb-mn2nw2xfj5wcy.akamaized.net/Shades_of_Black.m3u8
 #EXTINF:-1 tvg-id="ShoutFactoryTV.us@SD",Shout! TV (1080p)
@@ -596,8 +586,6 @@ https://d3qzt5cx2j8lfl.cloudfront.net/playlist.m3u8
 https://d8b6mh9us4zvx.cloudfront.net/TEAM_USA_TV.m3u8
 #EXTINF:-1 tvg-id="TED.us@SD",TED (1080p)
 https://d1b16tvvxk3tnu.cloudfront.net/TED.m3u8
-#EXTINF:-1 tvg-id="",Telemundo Al Día (720p)
-https://d1kq7q3vteqjb.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="Teletubbies.uk@SD",Teletubbies (720p)
 https://dy9gbyiaxw0rb.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="",Tennis Channel 2 (1080p) [Geo-blocked]

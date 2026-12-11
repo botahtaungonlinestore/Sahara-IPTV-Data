@@ -28,8 +28,6 @@ https://realitatealive.md/tv/rlive.m3u8
 http://188.237.212.16:8888/live/cameraFeed.m3u8
 #EXTINF:-1 tvg-id="TezaurTV.md@SD",Tezaur TV (576i)
 https://tezaurtv.md/stream/index.m3u8
-#EXTINF:-1 tvg-id="TSV.md@SD",TSV (1080p)
-https://tsv.md/stream/hls/tsv-online/index.m3u8
 #EXTINF:-1 tvg-id="TVRMoldova.md@HD",TVR Moldova HD (1440p)
 https://tvr-moldova.lg.mncdn.com/tvrmoldova/smil:tvrmoldova.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="TVRMoldova.md@HD",TVR Moldova HD (1080p)
@@ -38,3 +36,9 @@ https://tvr-moldova.lg.mncdn.com/tvrmoldova/smil:tvrmoldova.smil/playlist.m3u8
 https://live.unutv.md/hls/unutv/index.m3u8
 #EXTINF:-1 tvg-id="VoceaBasarabieiTV.md@SD",Vocea Basarabiei TV
 https://media.voceabasarabiei.md/vocea/bitrate_1080p.m3u8
+#EXTINF:-1 tvg-id="AgroTVMoldova.md@SD",Agro TV Moldova (1080p)
+https://live.agrotv.md/hls/agrotv/index.m3u8
+#EXTINF:-1 tvg-id="BusuiocTV.md@SD",Busuioc TV (1080p)
+https://live.busuioctv.md/hls/busuioctv/index.m3u8
+#EXTINF:-1 tvg-id="DrochiaTV.md@SD",Drochia TV (1080p)
+http://89.41.66.141:8000/tvdrochia

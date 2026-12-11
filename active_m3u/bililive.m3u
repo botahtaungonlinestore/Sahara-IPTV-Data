@@ -1,7 +1,13 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="2026-12-01 16:13:08" tvg-logo="https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/tg.jpg" group-title="列表更新时间",2026-12-01 16:13:08
+#EXTINF:-1 tvg-name="2026-12-11 19:16:13" tvg-logo="https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/tg.jpg" group-title="列表更新时间",2026-12-11 19:16:13
 https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/time/time.mp4
 #EXTINF:-1 tvg-name="4K60PSDR-H264-AAC测试" tvg-logo="https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/tg.jpg" group-title="4K频道",4K60PSDR-H264-AAC测试
 https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/sdr4kvideo/playlist.m3u8
 #EXTINF:-1 tvg-name="4K60PHLG-HEVC-EAC3测试" tvg-logo="https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/tg.jpg" group-title="4K频道",4K60PHLG-HEVC-EAC3测试
 https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/hlg4kvideo/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i0.hdslb.com/bfs/live-key-frame/keyframe12111915001768508152bhh4q1.jpg" group-title="生活杂谈", 裸辞写小说，已签约！顺便拉黑父母！
+https://mursor.ottiptv.cc/bilibili/1768508152
+#EXTINF:-1 tvg-logo="https://i0.hdslb.com/bfs/live-key-frame/keyframe12111910001741180666375vqf.jpg" group-title="运动体育", 自由足球2  天梯前100 球场舞棍
+https://mursor.ottiptv.cc/bilibili/1741180666
+#EXTINF:-1 tvg-logo="https://i0.hdslb.com/bfs/live-key-frame/keyframe12111915000007434781hm3hhb.jpg" group-title="手工绘画", 辞职了
+https://mursor.ottiptv.cc/bilibili/7434781

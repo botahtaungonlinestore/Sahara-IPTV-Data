@@ -237,8 +237,6 @@ https://musicpassion.stream.laut.fm/musicpassion?t302=2023-04-25_20-31-15&uuid=a
 https://live.mycamtv.com/defstream.m3u8
 #EXTINF:-1,Oh La La
 http://hlsstr04.svc.iptv.rt.ru/hls/CH_OLALA/variant.m3u8?version=2
-#EXTINF:-1,Ola_Adult
-https://edge-hls.growcdnssedge.com/hls/265835313/master/265835313.m3u8
 #EXTINF:-1,Passion
 http://streaming.cloudmjs.com:8002/cfin.mp3
 #EXTINF:-1,Passion Love

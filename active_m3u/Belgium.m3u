@@ -22,8 +22,6 @@ https://foxkidstv.be:3369/stream/play.m3u8
 https://live.vrtcdn.be/groupb/live/9c429b62-e160-417a-b438-cdf985bcd352/live.isml/.m3u8
 #EXTINF:-1 tvg-id="Klara.be@SD",Klara (720p)
 https://live.vrtcdn.be/groupb/live/9c429b62-e160-417a-b438-cdf985bcd352/live.isml/.mpd
-#EXTINF:-1 tvg-id="LaUne.be@SD",La Une (1080p)
-http://41.205.93.154/LA-UNE/index.m3u8
 #EXTINF:-1 tvg-id="Matele.be@SD",MaTele (1080p) [Not 24/7]
 https://live.matele.be/hls/live.m3u8
 #EXTINF:-1 tvg-id="MNM.be@SD",MNM (720p)
@@ -54,5 +52,7 @@ https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/d14f1e64/index.m3u8
 https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/2f00284b/index.m3u8
 #EXTINF:-1 tvg-id="TVLux.be@SD",TV Lux (504p)
 https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/764748cd/index.m3u8
-#EXTINF:-1 tvg-id="WTV.be@SD",WTV (1080p)
-https://wtvlive.b-cdn.net/playlist.m3u8
+#EXTINF:-1 tvg-id="BAMTV.be@SD",BAM-TV (1080p)
+https://bamlive.tv/hls/bamtv.m3u8
+#EXTINF:-1 tvg-id="DisneyChannel.be@SD",Disney Channel
+http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass
