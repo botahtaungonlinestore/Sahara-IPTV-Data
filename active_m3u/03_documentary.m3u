@@ -1,0 +1,90 @@
+#EXTM3U
+#EXTM3U x-nexonic-playlist="Documentary"
+#EXTINF:-1 tvg-id="AlArabiyaPrograms.ae@SD" tvg-name="Al Arabiya Programs" tvg-country="AE" tvg-language="Arabic" group-title="United Arab Emirates",Al Arabiya Programs
+https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AlternaTV.ar@SD" tvg-name="AlternaTV" tvg-country="AR" tvg-language="Spanish" group-title="Argentina",AlternaTV
+https://tv.alterna.ar/web/live.m3u8
+#EXTINF:-1 tvg-id="ORFIII.at@HD" tvg-name="ORF III" tvg-country="AT" tvg-language="German" group-title="Austria",ORF III
+https://orf3.mdn.ors.at/orf/orf3/qxa/manifest.m3u8
+#EXTINF:-1 tvg-id="CGTNDocumentary.cn@SD" tvg-name="CGTN Documentary" tvg-country="CN" tvg-language="English" group-title="China",CGTN Documentary
+https://english-livebkali.cgtn.com/live/doccgtn.m3u8
+#EXTINF:-1 tvg-id="Nano.ru@HD" tvg-name="Nano" tvg-country="RU" tvg-language="Russian" group-title="Russia",Nano
+http://s1.tv-nano.com/Nano_rec/index.m3u8
+#EXTINF:-1 tvg-id="GZT.tr@SD" tvg-name="GZT" tvg-country="TR" tvg-language="Turkish" group-title="Turkiye",GZT
+https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/playlist.m3u8
+#EXTINF:-1 tvg-id="Atlas.us@SD" tvg-name="Atlas" tvg-country="US" tvg-language="English" group-title="United States",Atlas
+https://cdn.whiplash.cc/whiplash-atlas/index.m3u8
+#EXTINF:-1 tvg-id="BloombergOriginals.us@US" tvg-name="Bloomberg Originals" tvg-country="US" tvg-language="English" group-title="United States",Bloomberg Originals
+https://bloomberg.com/media-manifest/streams/qt.m3u8
+#EXTINF:-1 tvg-id="LawCrime.us@SD" tvg-name="Law & Crime" tvg-country="US" tvg-language="English" group-title="United States",Law & Crime
+https://cdn.lawandcrime.net/rewind/playlist.m3u8
+#EXTINF:-1 tvg-id="UMSATVUInternacional.bo@HD" tvg-name="UMSA TVU Internacional" tvg-country="BO" tvg-language="Spanish" tvg-logo="https://tvu.umsa.bo/documents/780216/12171558/Logo+TVU-Int.png/b67c9c61-7516-e38a-a425-72e61f3824c6?t=1751574228493" group-title="Bolivia" x-tier="community" x-status="verified" x-quality="720p",UMSA TVU Internacional
+https://edge.enhdtv.com/8026/index.m3u8
+#EXTINF:-1 tvg-id="NatureTime.ca@AU" tvg-name="NatureTime (AU)" tvg-country="CA" tvg-language="English" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="Canada" x-tier="community" x-status="verified" x-quality="1080p",NatureTime (AU)
+https://amg00090-blueantllc-lovenatureau-samsungnz-r3iaz.amagi.tv/playlist/amg00090-blueantllc-lovenatureau-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-id="NatureTime.ca@France" tvg-name="NatureTime (France)" tvg-country="CA" tvg-language="French" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="Canada" x-tier="community" x-status="verified" x-quality="1080p",NatureTime (France)
+https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="WaterBear.ch@SD" tvg-name="WaterBear" tvg-country="CH" tvg-language="English" tvg-logo="https://framerusercontent.com/images/41VQQ7F0fYlp1MX1N4Ixog5QnPI.png" group-title="Switzerland" x-tier="community" x-status="verified" x-quality="1080p",WaterBear
+https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg01415-waterbearnetwor-waterbear-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-id="wedotvBigStories.ch@INT" tvg-name="wedotv Big Stories" tvg-country="CH" tvg-language="English;German;Italian" tvg-logo="https://i.imgur.com/6uB2U0y.png" group-title="Switzerland" x-tier="community" x-status="verified" x-quality="1080p",wedotv Big Stories
+https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8
+#EXTINF:-1 tvg-id="CuriosityNOW.de@EN" tvg-name="Curiosity NOW (EN)" tvg-country="DE" tvg-language="English" tvg-logo="https://i.imgur.com/gJ9eMaG.png" group-title="Germany" x-tier="community" x-status="verified" x-quality="1080p",Curiosity NOW (EN)
+https://amg00170-amg00170c4-samsung-gb-4232.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Dokusat.de@SD" tvg-name="Dokusat" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/GadfTwF.png" group-title="Germany" x-tier="community" x-status="verified" x-quality="1080p",Dokusat
+https://muc3.iptv-playoutcenter.de/dokusat/dokusat1/playlist.m3u8
+#EXTINF:-1 tvg-id="HistoireTV.fr@SD" tvg-name="Histoire TV" tvg-country="FR" tvg-language="French" tvg-logo="https://i.imgur.com/hxuJXll.png" group-title="France" x-tier="community" x-status="verified" x-quality="720p",Histoire TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/histoire/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="PersianaDocs.fr@HD" tvg-name="Persiana Docs" tvg-country="FR" tvg-language="Persian" group-title="France" x-tier="community" x-status="verified" x-quality="720p",Persiana Docs
+https://scihls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="PersianaTravel.fr@SD" tvg-name="Persiana Travel" tvg-country="FR" tvg-language="Persian" group-title="France" x-tier="community" x-status="verified" x-quality="720p",Persiana Travel
+https://ptravelhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="DocuBayTV.in@SD" tvg-name="DocuBay TV" tvg-country="IN" tvg-language="English" tvg-logo="https://i.imgur.com/OGyeLLR.png" group-title="India" x-tier="community" x-status="verified" x-quality="1080p",DocuBay TV
+https://cc-mgr91yrk4pehy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mgr91yrk4pehy/playlist.m3u8
+#EXTINF:-1 tvg-id="EpicCrimes.in@SD" tvg-name="Epic Crimes" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://i.imgur.com/a5kaqDc.png" group-title="India" x-tier="community" x-status="verified" x-quality="1080p",Epic Crimes
+https://cc-wsuyg2uxeak04.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wsuyg2uxeak04/master.m3u8
+#EXTINF:-1 tvg-id="SafariTV.in@SD" tvg-name="Safari TV" tvg-country="IN" tvg-language="Malayalam" tvg-logo="https://dtil.tmsimg.com/assets/s143739_ld_h15_aa.png?lock=720x540" group-title="India" x-tier="community" x-status="verified" x-quality="720p",Safari TV
+https://mumt04.tangotv.in/m18aqlK4SAFARITV/index.m3u8
+#EXTINF:-1 tvg-id="KarbalaDocumentary.iq@HD" tvg-name="Karbala Documentary" tvg-country="IQ" tvg-language="Arabic" tvg-logo="https://www.karbala-tv.iq/documentary/static/img/logo.png" group-title="Iraq" x-tier="community" x-status="verified" x-quality="1080p",Karbala Documentary
+https://ktvlive.online/stream/hls/ch3.m3u8
+#EXTINF:-1 tvg-id="MRTVFarmer.mm@SD" tvg-name="MRTV Farmer" tvg-country="MM" tvg-language="Burmese" tvg-logo="https://i.imgur.com/f4PWvrW.jpg" group-title="Myanmar" x-tier="community" x-status="verified" x-quality="1080p",MRTV Farmer
+https://mrtvott.com/cache/MRTV-FARMER/master.m3u8
+#EXTINF:-1 tvg-id="INWILD.nl@SD" tvg-name="INWILD" tvg-country="NL" tvg-language="English" tvg-logo="https://cdn.uc.assets.prezly.com/92770c71-9d6f-400f-8311-38e9cfec52c2/InWild_landscape-green.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="1080p",INWILD
+https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-id="CityEdenKinoDok.ru@HD" tvg-name="City Eden KinoDok" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/itRbMX3.png" group-title="Russia" x-tier="community" x-status="verified" x-quality="1080p",City Eden KinoDok
+https://cityeden.catcast.tv/content/38354/index.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Fakty.ru@SD" tvg-name="Smotrim 100% Fakty" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/dB3cJzO.png" group-title="Russia" x-tier="community" x-status="verified" x-quality="1080p",Smotrim 100% Fakty
+https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8
+#EXTINF:-1 tvg-id="TheExplorers.ru@SD" tvg-name="The Explorers" tvg-country="RU" tvg-language="Russian" tvg-logo="https://www.oreol.tv/img/news/Logo_The_Explorers_Bleu.png" group-title="Russia" x-tier="community" x-status="verified" x-quality="1080p",The Explorers
+https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
+#EXTINF:-1 tvg-id="AsharqDocumentary.sa@SD" tvg-name="Asharq Documentary" tvg-country="SA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/v6VsFEt.png" group-title="Saudi Arabia" x-tier="community" x-status="verified" x-quality="1080p",Asharq Documentary
+https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us@HD" tvg-name="Animal Planet Latin America" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="United States" x-tier="community" x-status="verified" x-quality="1080p",Animal Planet Latin America
+https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8
+#EXTINF:-1 tvg-id="Backstage.us@SD" tvg-name="Backstage" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/qcTNvNU.png" group-title="United States" x-tier="community" x-status="verified" x-quality="1080p",Backstage
+https://d2ah48mnofquik.cloudfront.net/Backstage.m3u8
+#EXTINF:-1 tvg-id="BritBoxMysteries.us@SD" tvg-name="BritBox Mysteries" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/PJdzoLN.png" group-title="United States" x-tier="community" x-status="verified" x-quality="1080p",BritBox Mysteries
+https://linear-796.frequency.stream/mt/vizio/796/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="DangerTV.us@SD" tvg-name="Danger TV" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/4aTk45R.png" group-title="United States" x-tier="community" x-status="verified" x-quality="1080p",Danger TV
+https://wurldangertv.global.transmit.live/hls/6862ae41cebca70ae8b8c068/v1/dangertv/vizio_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="Dateline247.us@SD" tvg-name="Dateline 24/7" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/8mAJuut.png" group-title="United States" x-tier="community" x-status="verified" x-quality="1080p",Dateline 24/7
+https://dz59iptwz5rxs.cloudfront.net/live/master.m3u8
+#EXTINF:-1 tvg-id="DeadlyWomen.us@UK" tvg-name="Deadly Women" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/dDVZ5Vd.png" group-title="United States" x-tier="community" x-status="verified" x-quality="1080p",Deadly Women
+https://d1mgh147xpmgs8.cloudfront.net/DeadlyWomen_GB.m3u8
+#EXTINF:-1 tvg-id="DocumentaryPlus.us@US" tvg-name="Documentary+" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/x57klfS.png" group-title="United States" x-tier="community" x-status="verified" x-quality="1080p",Documentary+
+https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="Getfactual.us@UK" tvg-name="Get.factual" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/4oVcjLd.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",Get.factual
+https://d1nhni5l2n8hjt.cloudfront.net/gf.m3u8
+#EXTINF:-1 tvg-id="History2LatinAmerica.us@Panregional" tvg-name="History 2 Latin America" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png" group-title="United States" x-tier="community" x-status="verified" x-quality="1080p",History 2 Latin America
+https://cdnbarinas.tvzamora.com/history2/index.m3u8
+#EXTINF:-1 tvg-id="HistoryAsia.us@SD" tvg-name="History Asia" tvg-country="US" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="United States" x-tier="community" x-status="verified" x-quality="1080p",History Asia
+https://freem3u.xyz/api/live/play.m3u8?vid=9856
+#EXTINF:-1 tvg-id="HistoryLatinAmerica.us@Panregional" tvg-name="History Latin America" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="United States" x-tier="community" x-status="verified" x-quality="1080p",History Latin America
+https://cdnbarinas.tvzamora.com/history/index.m3u8
+#EXTINF:-1 tvg-id="LuckyDog.us@SD" tvg-name="Lucky Dog" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/1j4gwL3.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",Lucky Dog
+https://d3j95sejv6mybj.cloudfront.net/Lucky_Dog.m3u8
+#EXTINF:-1 tvg-id="Reelz.us@SD" tvg-name="Reelz" tvg-country="US" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Reelz.svg/960px-Reelz.svg.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",Reelz
+https://a-cdn.klowdtv.com/live2/reelz_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="ReelzFamousInfamous.us@HD" tvg-name="Reelz Famous & Infamous" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/czrTtNK.png" group-title="United States" x-tier="community" x-status="verified" x-quality="1080p",Reelz Famous & Infamous
+https://linear-190.frequency.stream/mt/vizio/190/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="Unidentified.us@SD" tvg-name="Unidentified" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/naYszow.jpg" group-title="United States" x-tier="community" x-status="verified" x-quality="1080p",Unidentified
+https://d3ify425qsio2d.cloudfront.net/playlist.m3u8

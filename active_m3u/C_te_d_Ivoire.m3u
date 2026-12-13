@@ -11,3 +11,7 @@ https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8
 https://video1.getstreamhosting.com:1936/8244/8244/playlist.m3u8
 #EXTINF:-1 tvg-id="RTVC.ci@SD",RTVC (720p)
 https://cdn140m.panaccess.com/HLS/RTVC/index.m3u8
+#EXTINF:-1 tvg-id="TVAlBayane.ci@SD",TV Al Bayane (1080p)
+https://api.albayane.ci/streams/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="7Info.ci@SD",7 Info (1080p)
+https://stream.7info.net/live/7info/index.m3u8
