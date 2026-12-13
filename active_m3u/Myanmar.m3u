@@ -28,7 +28,7 @@ https://live.pyoneplay.com/live/01m2tfrqkdceydf6g6f48pdrmn/index.m3u8
 #EXTINF:-1 tvg-name="MRTV-4" tvg-logo="" group-title="Myanmar TV",MRTV-4
 https://live.pyoneplay.com/live/01m2sn12yc6v2enx392qj2ekqt/index.m3u8
 #EXTINF:-1,UNI TV
-https://live.unitvmm.com/live/unitv01/720p/chunks.m3u8
+https://live.unitvmm.com/live/unitv01/playlist.m3u8
 #EXTINF:-1 tvg-id="HluttawSD.mm@SD",Hluttaw S & D
 https://mrtvott.com/cache/MRTV-HLUTTAW/master.m3u8
 #EXTINF:-1 tvg-id="MRTVEntertainment.mm@SD",MRTV Entertainment
@@ -37,4 +37,17 @@ https://mrtvott.com/cache/MRTV-Ent-HD/master.m3u8
 https://mrtvott.com/cache/MRTV-NEWS-HD/master.m3u8
 #EXTINF:-1 tvg-id="MyanmarInternationalTV.mm@SD",Myanmar International TV
 https://mrtvott.com/cache/MITV/master.m3u8
-
+#EXTINF:-1,MRTV HD
+https://mrtvott.com/cache/MRTV-HD/master.m3u8
+#EXTINF:-1 tvg-id="5Plus.mm@SD",5 Plus 
+https://mmtvs.exliatycl.online/5plus/stream.m3u8
+#EXTINF:-1 tvg-id="Channel9.mm@SD",Channel 9 (720p)
+https://mmtvs.exliatycl.online/channel9/stream.m3u8
+#EXTINF:-1 tvg-id="ChannelK.mm@SD",Channel K (720p)
+https://mmtvs.exliatycl.online/channelk/stream.m3u8
+#EXTINF:-1 tvg-id="MEntertainmentChannel.mm@SD",M Entertainment Channel (720p)
+https://mmtvs.exliatycl.online/mchannel/stream.m3u8
+#EXTINF:-1 tvg-id="",MCS (720p)
+https://l1-xl1.myanmarnet.com/relay2/mcs/ch1/stream.m3u8
+#EXTINF:-1 tvg-id="MRTV.mm@HD",MRTV (720p)
+https://asia.sipradius.net/cache/SEAGames4/master.m3u8
