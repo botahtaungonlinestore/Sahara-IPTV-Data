@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""SAHARA IPTV Playlist Builder v4.2 (Fast Non-Blocking + Categories + Blocklist).
+"""SAHARA IPTV Playlist Builder v4.3 (Dynamic Nexonic Categories + Fast Validation).
 
 Collect M3U/M3U8 playlists from configured public GitHub repositories,
-configured remote playlist URLs, category/18+ sources, and local extra_*.m3u
-files. Filters blocked channels, checks HTTP(S) stream endpoints, de-duplicates
-entries, validates generated playlists, and publishes atomically.
+including the Nexonic IPTV category folder, remote playlist URLs, optional
+18+ sources, and local extra_*.m3u files. Filter blocked channels, validate
+HTTP(S) endpoints, de-duplicate entries, and publish atomically.
 """
 from __future__ import annotations
 
@@ -39,7 +39,7 @@ except ImportError:
 # CONFIGURATION
 # ---------------------------------------------------------------------------
 APP_NAME = "SAHARA IPTV Playlist Builder"
-APP_VERSION = "4.2.0"
+APP_VERSION = "4.3.0"
 
 
 def _env_int(name: str, default: int, minimum: int, maximum: int) -> int:
@@ -71,6 +71,11 @@ USER_AGENT = f"SAHARA-IPTV-Playlist-Builder/{APP_VERSION}"
 EXTRA_MYANMAR_FILE = "extra_myanmar.m3u"
 PLAYLIST_EXTENSIONS = (".m3u", ".m3u8")
 
+NEXONIC_CATEGORIES_API_URL = (
+    "https://api.github.com/repos/nexonic-technologies/nexonic-iptv/"
+    "contents/playlists/categories"
+)
+
 GITHUB_CONTENTS_URLS = [
     "https://api.github.com/repos/iptv-org/iptv/contents/streams",
     "https://api.github.com/repos/YueChan/Live/contents",
@@ -78,20 +83,19 @@ GITHUB_CONTENTS_URLS = [
     "https://api.github.com/repos/youshandefeiyang/IPTV-URL-1/contents",
     "https://api.github.com/repos/youshandefeiyang/IPTV-URL/contents",
     "https://api.github.com/repos/mursor1985/LIVE/contents",
+    # Automatically import every .m3u/.m3u8 file in this exact category folder.
+    NEXONIC_CATEGORIES_API_URL,
 ]
 
 _DEFAULT_MIGU_URL = "https://migu.yang-1989.xyz/playlist.m3u"
 _DEFAULT_WAASTUDIOS_URL = "http://events.waastudios.dpdns.org:8877/sub/wDIWWCqpBc4hvIBFOXCX8ZrhPEOPCyjV/playlist.m3u"
 _DEFAULT_MYIPTV_URL = "https://github.chenc.dev/raw.githubusercontent.com/CKL1211/eric/refs/heads/master/MyIPTV.m3u"
 
-# Curated categories placed directly below Myanmar (01..04 sort before A..Z)
-# and 18+ Adults placed at the very bottom (ZZ_ sorts after all countries).
+# The old manually curated Myanmar sub-category sources have been removed.
+# Nexonic categories are discovered dynamically from its GitHub folder above.
+# Keep the optional 18+ group at the bottom (ZZ_ sorts after ordinary names).
 CURATED_CATEGORY_SOURCES: list[tuple[str, str]] = [
-    ("01_အားကစားလိုင်းများ.m3u", "https://iptv-org.github.io/iptv/categories/sports.m3u"),
-    ("02_ရုပ်ရှင်လိုင်းများ.m3u", "https://iptv-org.github.io/iptv/categories/movies.m3u"),
-    ("03_ဂီတလိုင်းများ.m3u", "https://iptv-org.github.io/iptv/categories/music.m3u"),
-    ("04_သတင်းလိုင်းများ.m3u", "https://iptv-org.github.io/iptv/categories/news.m3u"),
-    # 18+ Adult M3U playlists merged into one bottom category (password-protected by app)
+    # 18+ Adult M3U playlists are merged into one bottom category.
     ("ZZ_18+_Adults.m3u", "https://raw.githubusercontent.com/fmhyplay/sources/main/lists/verified.m3u"),
     ("ZZ_18+_Adults.m3u", "https://raw.githubusercontent.com/fmhyplay/sources/main/lists/adultiptv.m3u"),
     ("ZZ_18+_Adults.m3u", "https://raw.githubusercontent.com/fmhyplay/sources/main/lists/izanami.m3u"),
@@ -605,6 +609,44 @@ def discover_github_playlists(
     return found
 
 
+def is_nexonic_categories_source(api_url: str) -> bool:
+    """Identify only the Nexonic playlists/categories GitHub source."""
+    parsed = parse_github_contents_url(api_url)
+    if not parsed:
+        return False
+    owner, repo, requested_path = parsed
+    return (
+        owner.casefold() == "nexonic-technologies"
+        and repo.casefold() == "nexonic-iptv"
+        and requested_path.strip("/").casefold() == "playlists/categories"
+    )
+
+
+def number_nexonic_category_files(items: list[dict[str, str]]) -> list[dict[str, str]]:
+    """Prefix category filenames with stable numeric order for the playlist UI.
+
+    The source files remain untouched on GitHub. Only the local output filenames
+    get a 01_, 02_, ... prefix. Sorting is alphabetical by source filename, so
+    newly added category playlists are picked up automatically on the next run.
+    """
+    ordered = sorted(items, key=lambda item: item.get("filename", "").casefold())
+    numbered: list[dict[str, str]] = []
+
+    for index, item in enumerate(ordered, start=1):
+        original_name = Path(item.get("filename", "category.m3u")).name
+        original_path = Path(original_name)
+        suffix = original_path.suffix.lower() or ".m3u"
+        stem = re.sub(r"[^A-Za-z0-9_-]+", "_", original_path.stem).strip("_-")
+        if not stem:
+            stem = f"category_{index}"
+
+        renamed = dict(item)
+        renamed["filename"] = f"{index:02d}_{stem}{suffix}"
+        numbered.append(renamed)
+
+    return numbered
+
+
 # ---------------------------------------------------------------------------
 # SOURCE COLLECTION
 # ---------------------------------------------------------------------------
@@ -656,6 +698,12 @@ def collect_all_playlists(
             ):
                 try:
                     items = future.result()
+                    if is_nexonic_categories_source(api_url):
+                        items = number_nexonic_category_files(items)
+                        log.info(
+                            "Nexonic category folder: discovered %d playlist file(s)",
+                            len(items),
+                        )
                     stats.source_files_discovered += len(items)
                     for item in items:
                         source_jobs.append({
