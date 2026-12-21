@@ -25,6 +25,8 @@ https://5e85d90130e77.streamlock.net/6010/ngrp:6010_all/playlist.m3u8
 https://60417ddeaf0d9.streamlock.net/edntv/videoedntv/playlist.m3u8
 #EXTINF:-1 tvg-id="GirasolTV.hn@SD",Girasol TV (1080i)
 https://s.emisoras.tv:8081/girasoltv/index.m3u8
+#EXTINF:-1 tvg-id="GuayapeTV.hn@SD",Guayape TV
+https://tv.bitstreaming.net:8443/live/guayapetv.m3u8
 #EXTINF:-1 tvg-id="ICNDigital.hn@SD",ICN Digital
 https://streaming.icndigital.com/live_output/icn_live_stream_1.m3u8
 #EXTINF:-1 tvg-id="JBNTV.hn@SD",JBN TV (1080p)
@@ -70,6 +72,8 @@ https://teleceiba.com/stream/tlcb720.m3u8
 https://s.emisoras.tv:8081/telemas/index.m3u8
 #EXTINF:-1 tvg-id="TelevisionMetropolis191.hn@SD",Televisión Metrópolis 19.1 (1080p) [Not 24/7]
 https://5e85d90130e77.streamlock.net/6028/6028/playlist.m3u8
+#EXTINF:-1 tvg-id="TelevisionMetropolis192.hn@SD",Televisión Metrópolis 19.2 (1080p) [Not 24/7]
+https://5e85d90130e77.streamlock.net/6014/6014/playlist.m3u8
 #EXTINF:-1 tvg-id="TelevisionOlanchana.hn@SD",Television Olanchana (1080p)
 https://viewhn.com/canal30/live/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCentroHD.hn@SD",TV Centro HD (720p)
@@ -99,13 +103,15 @@ https://restreamer.multicable.hn/memfs/f77566c6-2137-4447-96dd-4a5aa063a7fd.m3u8
 #EXTINF:-1 tvg-id="UncionTV.hn@SD",Uncion TV (1080p)
 #EXTVLCOPT:http-referrer=https://multicablemas.com/
 https://restreamer.multicable.hn/memfs/2846d90c-9817-4032-bf07-c1f8f4e54c4f.m3u8
-#EXTINF:-1 tvg-id="AZATVHD.hn@SD",AZA TV HD (1280p)
-https://novacasthd.com/hls/azatvhn/index.m3u8
-#EXTINF:-1 tvg-id="BuendiaTV.hn@SD",Buendia TV (1080p)
-https://novacasthd.com/hls/buendiamundo/index.m3u8
 #EXTINF:-1 tvg-id="EmanuelTV.hn@SD",Emanuel TV (1080p)
 https://live2.teve.pro/live/emanueltv/index.m3u8
 #EXTINF:-1 tvg-id="GloboTV.hn@SD",Globo TV (1080p)
 https://stream.condoristream.com/live/g2pFZAuNDeqeDdDBr7PEqngdC7TzxFWl/index.m3u8
 #EXTINF:-1 tvg-id="TigoSports.hn@SD",Tigo Sports (1080p)
 http://186.33.57.100:8000/play/a2r7/index.m3u8
+#EXTINF:-1 tvg-id="VTV.hn@SD",VTV (720p)
+https://streaming.onnethn.com/VTV/playlist.m3u8
+#EXTINF:-1 tvg-id="HCH.hn@SD",HCH (720p)
+https://streaming.onnethn.com/HCH/playlist.m3u8
+#EXTINF:-1 tvg-id="HCH.hn@SD",HCH (1080p)
+http://190.124.20.69/HCH/index.m3u8

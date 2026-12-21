@@ -9,6 +9,8 @@ https://cdn15.live-tv.cloud/ua_infinitas_tv/news24-abr/playlist.m3u8
 https://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="366TV.ua@SD",36.6 TV
 https://dash2.antik.sk/live/test_tridsatsest_hd_atktv/playlist.m3u8
+#EXTINF:-1 tvg-id="100NEWS.ua@SD",100% News (576p)
+http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8
 #EXTINF:-1 tvg-id="ApostropheTV.ua@SD",Apostrophe TV (1080p)
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.2.165/index.m3u8
@@ -23,8 +25,6 @@ https://avers.pp.ua/hls/efir.m3u8
 https://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8
 #EXTINF:-1 tvg-id="Channel5.ua@SD",Channel 5 (1080p)
 https://api-tv.ipnet.ua/api/v1/manifest/2118742539.m3u8
-#EXTINF:-1 tvg-id="Channel7Ukraine.ua@SD",Channel 7 Ukraine (720p)
-http://cdn10.live-tv.od.ua:8081/7tvod/7tvod-abr/7tvod/7tvod/playlist.m3u8
 #EXTINF:-1 tvg-id="Channel8.ua@SD",Channel 8
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.0.138/index.m3u8
@@ -136,6 +136,8 @@ https://rtsp.cdn.ua/tva.ua_live/_definst_/livestream/playlist.m3u8
 http://85.238.112.69:8811/hls_sec/239.0.4.18-.m3u8
 #EXTINF:-1 tvg-id="NTKTV.ua@SD",НТК ТВ (1080p) [Not 24/7]
 https://stream.ntktv.ua/s/ntk/ntk.m3u8
+#EXTINF:-1 tvg-id="ObshchestvennoeNezavisimoeTelevidenie.ua@SD",Общественное Независимое Телевидение (576p)
+http://85.238.112.40:8810/hls_sec/239.33.75.33-.m3u8
 #EXTINF:-1 tvg-id="OrbitaTV.ua@SD",Орбіта ТВ (360p) [Not 24/7]
 http://ftp.orbita.dn.ua/hls/orbita.m3u8
 #EXTINF:-1 tvg-id="PervyygorodskoyOdessa.ua@SD",Первый Городской (Одесса) (576p)
@@ -153,40 +155,21 @@ https://cdn10.live-tv.cloud/sferarv/sferarv-abr/playlist.m3u8
 http://hls.cdn.ua/tva.ua_live/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="TVA.ua@SD",ТВА (Чернiвцi) (576p)
 http://rtsp.cdn.ua/tva.ua_live/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="Reporter.ua@SD",Телеканал Репортер Одесса (720p)
+http://cdn1.live-tv.od.ua:8081/31chod/31chod-abr/31chod/31chod/playlist.m3u8
 #EXTINF:-1 tvg-id="TV7Kharkiv.ua@SD",TV7 Kharkiv (576p)
 https://twitch.n4ri.xyz/tv7kharkov/index.m3u8
-#EXTINF:-1 tvg-id="PravdaTUTLviv.ua@SD",PravdaTUT Lviv
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://138.201.201.47//playlist.php?id=pravda_lviv
-#EXTINF:-1 tvg-id="AvtoradioUkraine.ua@SD",Avtoradio Ukraine
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://138.201.201.47//playlist.php?id=avtoradio_fm
 #EXTINF:-1 tvg-id="UTravel.ua@SD",U Travel
 http://194.213.121.1:4321/udp/228.0.0.42:1234
-#EXTINF:-1 tvg-id="ViasatKino.ua@SD",Viasat Kino
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://138.201.201.47/playlist.php?id=viasat_kino
-#EXTINF:-1 tvg-id="ViasatKinoAction.ua@SD",Viasat Kino Action
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://138.201.201.47/playlist.php?id=viasat_action
-#EXTINF:-1 tvg-id="ViasatKinoComedy.ua@SD",Viasat Kino Comedy
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://138.201.201.47/playlist.php?id=viasat_comedy
-#EXTINF:-1 tvg-id="ViasatKinoWorld.ua@SD",Viasat Kino World
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://138.201.201.47/playlist.php?id=viasat_world
 #EXTINF:-1 tvg-id="TvoyeKinoHit.ua@SD",Tvoye Kino Hit
 http://194.213.121.1:4321/udp/228.0.3.173:1234
 #EXTINF:-1 tvg-id="TvoyeKinoAction.ua@SD",Tvoye Kino Action
 http://194.213.121.1:4321/udp/228.0.3.174:1234
 #EXTINF:-1 tvg-id="TvoyeKinoRelax.ua@SD",Tvoye Kino Relax
 http://194.213.121.1:4321/udp/228.0.3.175:1234
-#EXTINF:-1 tvg-id="SuspilneVinnytsia.ua@SD",Suspilne. Vinnytsia (1080p) [Geo-blocked]
-https://cdn15.live-tv.cloud/suspvin/1080i/playlist.m3u8
-#EXTINF:-1 tvg-id="SuspilneDonbas.ua@SD",Suspilne. Donbas
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://138.201.201.47/playlist.php?id=suspilne-donbas
 #EXTINF:-1 tvg-id="MEGOGOSport.ua@SD",MEGOGO Sport
 http://194.213.121.1:4321/udp/228.0.0.19:1234
 #EXTINF:-1 tvg-id="PLUSPLUS.ua@SD",PLUSPLUS
 http://194.213.121.1:4321/udp/228.0.3.61:1234
+#EXTINF:-1 tvg-id="TET.ua@SD",TET (1080p)
+http://edge01.cdn.omxx.net/live/ua/ua/unit/tet/index.m3u8

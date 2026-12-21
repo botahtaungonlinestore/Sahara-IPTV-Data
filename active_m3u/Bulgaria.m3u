@@ -99,6 +99,8 @@ http://213.91.179.28:8000/play/a0cf
 #EXTINF:-1 tvg-id="KinoNova.bg@SD",Kino Nova
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a041
+#EXTINF:-1 tvg-id="LightChannel.bg@SD",Light Channel (480p) [Not 24/7]
+https://streamer1.streamhost.org/salive/GMIlcbgM/playlist.m3u8
 #EXTINF:-1 tvg-id="MagicTV.bg@SD",Magic TV (720p)
 https://bss1.neterra.tv/magictv/magictv.m3u8
 #EXTINF:-1 tvg-id="MaxSport1.bg@SD",Max Sport 1 (720p)
@@ -164,9 +166,6 @@ https://streamer103.neterra.tv/tiankov-folk/live.m3u8
 https://streamer103.neterra.tv/tiankov-orient/live.m3u8
 #EXTINF:-1 tvg-id="TravelTV.bg@SD",Travel TV (576p)
 https://streamer103.neterra.tv/travel/live.m3u8
-#EXTINF:-1 tvg-id="TVRodina.bg@SD",TV Rodina (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://shift03.isp.bg/RodinaTV/index.m3u8
 #EXTINF:-1 tvg-id="TVSpravedlivaBulgariya.bg@SD",TV Spravedliva Bulgariya
 https://tv.tvsb.bg/112.m3u8
 #EXTINF:-1 tvg-id="TVZagora.bg@SD",TV Zagora (576p)
@@ -193,5 +192,13 @@ http://109.104.223.124/hls/stream1.m3u8
 https://tv1.cloudcdn.bg/temp/livestream.m3u8
 #EXTINF:-1 tvg-id="MaxOne.bg@SD",Max One
 http://92.247.25.42:11175/
-#EXTINF:-1 tvg-id="BNT1.bg@SD",BNT 1 (720p) [Not 24/7]
-https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI0NzYiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5OF8yM18yMTNfMTYzXzg4ODgiLCJ0cyI6MTc5NjYwMDk5Mjk4OH0
+#EXTINF:-1 tvg-id="BNT1.bg@SD",BNT 1 (576p)
+http://edge01.cdn.omxx.net/live/bg/bg/unit/bnt_1/index.m3u8
+#EXTINF:-1 tvg-id="BNT2.bg@SD",BNT 2 (720p)
+http://edge01.cdn.omxx.net/live/bg/bg/unit/bnt_2/index.m3u8
+#EXTINF:-1 tvg-id="BNT3.bg@SD",BNT 3
+http://edge01.cdn.omxx.net/live/bg/bg/unit/bnt_3/index.m3u8
+#EXTINF:-1 tvg-id="BNT4.bg@SD",BNT 4 (576p)
+http://edge01.cdn.omxx.net/live/bg/bg/unit/bnt_4/index.m3u8
+#EXTINF:-1 tvg-id="NickJr.bg@SD",Nick Jr. (1080p)
+http://edge02.cdn.omxx.net/live/bg/bg/nickelodeon/nick_jr/index.m3u8

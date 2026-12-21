@@ -1,0 +1,181 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="CCTV16" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/CCTV16_4K.png" group-title="4K台",CCTV16 4K
+http://180.165.58.191:4022/rtp/233.18.204.215:5140
+#EXTINF:-1 tvg-id="CCTV16" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/CCTV16_4K.png" group-title="4K台",CCTV16 4K
+http://180.165.58.191:4022/rtp/233.18.204.114:5140
+#EXTINF:-1 tvg-id="多彩文体" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/欢笑剧场4K.png" group-title="4K台",多彩文体
+http://180.165.58.191:4022/rtp/233.18.204.115:5140
+#EXTINF:-1 tvg-id="多彩文体" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/欢笑剧场4K.png" group-title="4K台",多彩文体
+http://180.165.58.191:4022/rtp/233.18.204.205:5140
+#EXTINF:-1 tvg-id="BesTV4K动画" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/BesTV4K.png" group-title="4K台",BesTV4K动画
+http://180.165.58.191:4022/rtp/233.18.204.171:5140
+#EXTINF:-1 tvg-id="BesTV4K电影" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/BesTV4K.png" group-title="4K台",BesTV4K电影
+http://180.165.58.191:4022/rtp/233.18.204.169:5140
+#EXTINF:-1 tvg-id="BesTV4K记录" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/BesTV4K.png" group-title="4K台",BesTV4K记录
+http://180.165.58.191:4022/rtp/233.18.204.170:5140
+#EXTINF:-1 tvg-id="翡翠台" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/翡翠台高清.png" group-title="港澳台",翡翠台
+https://cdn3.indevs.in/stream/tvb/fct4k/
+#EXTINF:-1 tvg-id="翡翠台" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/翡翠台高清.png" group-title="港澳台",翡翠台
+https://cdn3.indevs.in/stream/tvb/fct/
+#EXTINF:-1 tvg-id="無綫新聞台" tvg-name="無綫新聞台" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/无线新闻.png" group-title="港澳台",無綫新聞台
+https://cdn.qd.je/163189/wxxw
+#EXTINF:-1 tvg-id="TVB-2" tvg-name="娛樂新聞台" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/娱乐新闻.png" group-title="港澳台",娛樂新聞台
+https://cdn.qd.je/163189/ylxw
+#EXTINF:-1 tvg-id="凤凰中文台" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/PhoenixHD.png" group-title="港澳台",凤凰中文台
+https://cdn.qd.je/163189/fhzw
+#EXTINF:-1 tvg-id="凤凰资讯台" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/PhoenixNewsHD.png" group-title="港澳台",凤凰資訊台
+https://cdn.qd.je/163189/fhzx
+#EXTINF:-1 tvg-id="凤凰香港台" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/PhoenixHK.png" group-title="港澳台",凤凰香港台
+https://cdn.qd.je/163189/fhhk
+#EXTINF:-1 tvg-id="TVB Plus" tvg-name="TVB Plus" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/TVB_Plus_2024.png" group-title="港澳台",TVB Plus
+https://cdn3.indevs.in/stream/tvb/tvbp/
+#EXTINF:-1 tvg-id="TVB1" tvg-name="TVB1" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/翡翠1台.png" group-title="港澳台",TVB1
+https://cdn.qd.je/163189/tvb1
+#EXTINF:-1 tvg-id="TVBJ1" tvg-name="TVBJ1" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/TVBJ11.png" group-title="港澳台",TVBJ1
+https://cdn.qd.je/163189/j1
+#EXTINF:-1 tvg-id="TVB-5" tvg-name="TVB星河" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/无线星河.png" group-title="港澳台",TVB星河
+https://cdn.qd.je/163189/tvbxh2
+#EXTINF:-1 tvg-id="TVB-5" tvg-name="TVB星河" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/无线星河.png" group-title="港澳台",TVB星河
+https://cdn3.indevs.in/stream/live/tvbxh/
+#EXTINF:-1 tvg-id="g-d9859a" tvg-name="翡翠剧集台" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/翡翠剧集台.png" group-title="港澳台",翡翠劇集台
+https://cdn.qd.je/163189/tvbd
+#EXTINF:-1 tvg-id="WebVTT-3" tvg-name="黃金華劇台" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/黄金华剧台.png" group-title="港澳台",黃金華劇台
+https://cdn.qd.je/163189/hjhjt
+#EXTINF:-1 tvg-id="g-ec8e11" tvg-name="千禧經典台" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/千禧經典.png" group-title="港澳台",千禧經典台
+https://cdn.qd.je/163189/tvbc
+#EXTINF:-1 tvg-id="g-9a82c8" tvg-name="TVB Jade HD" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/TVB_Jade_Malaysia.png" group-title="港澳台",華麗翡翠台
+https://cdn.qd.je/163189/hlfct
+#EXTINF:-1 tvg-id="TVB" tvg-name="TVB亚洲武侠" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/亚洲武侠电视台.png" group-title="港澳台",亞洲武俠台
+https://cdn.qd.je/163189/yzwx
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%A4%A9%E6%98%A0%E9%A2%91%E9%81%93.png" group-title="港澳台",天映频道
+https://cdn3.indevs.in/stream/live/typd/
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%A4%A9%E6%98%A0%E7%BB%8F%E5%85%B8.png" group-title="港澳台",天映经典
+https://cdn3.indevs.in/stream/live/ccm/
+#EXTINF:-1 tvg-id="HOY TV" tvg-name="HOY TV" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/HOY_77.png" group-title="港澳台",HOY77
+https://cdn.qd.je/163189/hoy2
+#EXTINF:-1 tvg-id="RTHK31" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/RTHK31.png" group-title="港澳台",RTHK31
+https://cdn.qd.je/163189/rthk31
+#EXTINF:-1 tvg-id="RTHK32" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/RTHK32.png" group-title="港澳台",RTHK32
+https://cdn.qd.je/163189/rthk32
+#EXTINF:-1 tvg-id="RTHK33" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/RTHK33.png" group-title="港澳台",RTHK33
+https://cdn.qd.je/163189/rthk33
+#EXTINF:-1 tvg-id="ViuTV" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/VIUTV.png" group-title="港澳台",ViuTV
+https://cdn.qd.je/163189/viu
+#EXTINF:-1 tvg-id="ViuTVsix" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/VIUTVSIX.png" group-title="港澳台",ViuTV6
+https://cdn.qd.je/163189/viu6
+#EXTINF:-1 tvg-id="TVBS Asia" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/TVBSASIA.png" group-title="港澳台",TVBS Asia
+http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
+#EXTINF:-1 tvg-id="g-e01887" tvg-name="澳视澳门" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/澳门澳视.png" group-title="港澳台",澳視澳門
+https://cdn.qd.je/163189/asam
+#EXTINF:-1 tvg-id="g-81ff8e" tvg-name="澳视Macau" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/澳门MACAU.png" group-title="港澳台",澳門Macau
+https://cdn.qd.je/163189/as
+#EXTINF:-1 tvg-id="g-f83027" tvg-name="澳视体育" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/澳門體育.png" group-title="港澳台",澳門體育
+https://cdn.qd.je/163189/amty
+#EXTINF:-1 tvg-id="g-421efd" tvg-name="澳视综艺" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/澳门综艺.png" group-title="港澳台",澳門綜藝
+https://cdn.qd.je/163189/amzy
+#EXTINF:-1 tvg-id="g-fc69e0" tvg-name="澳门莲花" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/莲花卫视.png" group-title="港澳台",澳門蓮花
+https://cdn.qd.je/163189/amlh
+#EXTINF:-1 tvg-id="Astro-AEC" tvg-name="AEC" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/AstroAEC.png" group-title="港澳台",AstroAEC
+https://cdn3.indevs.in/stream/live/aec/
+#EXTINF:-1 tvg-id="Astro-AOD" tvg-name="AOD" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/AstroAOD.png" group-title="港澳台",AstroAOD
+https://cdn3.indevs.in/stream/live/hxt/
+#EXTINF:-1 tvg-id="Astro" tvg-name="HUA HEE DAI" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/Astro欢喜台.png" group-title="港澳台",Astro欢喜台
+https://cdn.qd.je/163189/hxt
+#EXTINF:-1 tvg-id="g-67a67f" tvg-name="iQIYI" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/Astro_iQIYI.png" group-title="港澳台",爱奇艺
+https://cdn3.indevs.in/stream/live/iqiyi/
+#EXTINF:-1 tvg-id="g-67a67f" tvg-name="iQIYI" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/Astro_iQIYI.png" group-title="港澳台",爱奇艺
+https://cdn.qd.je/163189/iqiyi
+#EXTINF:-1 tvg-id="g-cf2cf7" tvg-name="民視影劇台" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/民视影剧.png" group-title="港澳台",民視影劇
+https://cdn.qd.je/163189/msyj
+#EXTINF:-1 tvg-id="g-4fea55" tvg-name="公視戲劇" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/公视戏剧.png" group-title="港澳台",公視戲劇
+https://cdn.qd.je/163189/gsxj
+#EXTINF:-1 tvg-id="g-967f99" tvg-name="采昌影劇台" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/采昌影剧.png" group-title="港澳台",采昌影劇
+https://cdn.qd.je/163189/ccyj
+#EXTINF:-1 tvg-id="g-fc744a" tvg-name="龍華電影" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/龙华电影.png" group-title="港澳台",龍華電影
+https://cdn.qd.je/163189/lhdy
+#EXTINF:-1 tvg-id="g-e4f513" tvg-name="龍華經典" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/龙华经典.png" group-title="港澳台",龍華經典
+https://cdn.qd.je/163189/lhjd
+#EXTINF:-1 tvg-id="g-94145f" tvg-name="龍華偶像" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/龙华偶像.png" group-title="港澳台",龍華偶像
+https://cdn.qd.je/163189/lhox
+#EXTINF:-1 tvg-id="g-de829a" tvg-name="龍華日韓" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/龙华日韩.png" group-title="港澳台",龍華日韓
+https://cdn.qd.je/163189/lhrh
+#EXTINF:-1 tvg-id="g-e878f0" tvg-name="龍華戲劇" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/龙华戏剧.png" group-title="港澳台",龍華戲劇
+https://cdn.qd.je/163189/lhxj
+#EXTINF:-1 tvg-id="g-836478" tvg-name="龍華洋片" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/龙华洋片.png" group-title="港澳台",龍華洋片
+https://cdn.qd.je/163189/lhyp
+#EXTINF:-1 tvg-id="g-da5780" tvg-name="龍華卡通" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/龙华卡通.png" group-title="港澳台",龍華卡通
+https://cdn.qd.je/163189/lhkt
+#EXTINF:-1 tvg-id="g-29c405" tvg-name="靖天映畫" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/靖天映画.png" group-title="港澳台",靖天映画台
+https://cdn.qd.je/163189/jtyh
+#EXTINF:-1 tvg-id="g-18333f" tvg-name="靖天戲劇台" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/靖天戏剧.png" group-title="港澳台",靖天戏剧台
+https://cdn.qd.je/163189/jtxj
+#EXTINF:-1 tvg-id="g-db2b1b" tvg-name="靖天電影台" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/靖天电影.png" group-title="港澳台",靖天电影台
+https://cdn.qd.je/163189/jtdy
+#EXTINF:-1  tvg-name="靖洋戏剧台" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/靖洋戏剧台.png"  group-title="港澳台",靖洋戏剧台
+https://cdn.qd.je/163189/jyxj
+#EXTINF:-1 tvg-id="g-b3d1c4" tvg-name="影迷數位電影台" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/影迷数位电影.png" group-title="港澳台",影迷數位電影台
+https://cdn.qd.je/163189/ymswdyt
+#EXTINF:-1 tvg-id="amc" tvg-name="amc電影台" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/AMC电影.png" group-title="港澳台",amc電影台
+https://cdn.qd.je/163189/amc
+#EXTINF:-1 tvg-id="CinemaWorld" tvg-name="CinemaWorld頻道" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/CINEMAWORLD.png" group-title="港澳台",CinemaWorld
+https://cdn.qd.je/163189/cinemaworld
+#EXTINF:-1 tvg-id="My-Cinema-Europe" tvg-name="My Cinema Europe" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/MYCINEMAEUROPE.png" group-title="港澳台",MyCinemaEurope
+https://cdn.qd.je/163189/mce
+#EXTINF:-1 tvg-id="g-07014f" tvg-name="經典電影台" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/HKC经典电影.png" group-title="港澳台",经典电影台
+https://cdn.qd.je/163189/jddyt
+#EXTINF:-1 tvg-id="CMusic" tvg-name="電影原聲台CMusic" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/电影原声台CMUSIC.png" group-title="港澳台",CMusic
+https://cdn.qd.je/163189/cmusic
+#EXTINF:-1 tvg-id="DreamWorks" tvg-name="DreamWorks" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/DREAMWORKS.png" group-title="港澳台",DreamWorks
+https://cdn.qd.je/163189/dreamworks
+#EXTINF:-1 tvg-id="g-4aead6" tvg-name="精選動漫台" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/精选动漫.png" group-title="港澳台",精選動漫台
+https://cdn.qd.je/163189/jxdmt
+#EXTINF:-1 tvg-id="g-ca92ba" tvg-name="纬来体育台" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/纬来体育.png" group-title="港澳台",纬来体育
+https://cdn.qd.je/163189/wlty
+#EXTINF:-1 tvg-id="g-5fdce2" tvg-name="龙祥时代" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/龙祥电影.png" group-title="港澳台",龍祥時代
+https://cdn.qd.je/163189/lxsd
+#EXTINF:-1 tvg-id="g-b5181d" tvg-name="东森电影" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/东森电影.png" group-title="港澳台",東森電影
+https://cdn.qd.je/163189/dsdy
+#EXTINF:-1 tvg-id="g-ad88df" tvg-name="东森戏剧" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/东森戏剧.png" group-title="港澳台",東森戲劇
+https://cdn.qd.je/163189/dsxj
+#EXTINF:-1 tvg-id="g-2a67dd" tvg-name="东森洋片" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/东森洋片.png" group-title="港澳台",東森洋片
+https://cdn.qd.je/163189/dsyp
+#EXTINF:-1 tvg-id="g-4ffdc4" tvg-name="广东珠江" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广东珠江.png" group-title="廣東台",广东珠江
+https://cdn.qd.je/163189/gdzj
+#EXTINF:-1 tvg-id="g-0ba8c9" tvg-name="广东体育" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广东体育.png" group-title="廣東台",广东体育
+https://cdn.qd.je/163189/gdty
+#EXTINF:-1 tvg-id="g-42a88b" tvg-name="南国都市" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/南国都市.png" group-title="廣東台",南国都市
+https://cdn.qd.je/163189/ngds
+#EXTINF:-1 tvg-id="山西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山西卫视.png" group-title="衛視台",山西卫视
+http://180.165.58.191:4022/rtp/233.18.204.211:5140
+#EXTINF:-1 tvg-id="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/陕西卫视.png" group-title="衛視台",陕西卫视
+http://180.165.58.191:4022/rtp/233.18.204.223:5140
+#EXTINF:-1 tvg-id="g-c7a1bc-2" tvg-name="海峡卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/海峡卫视.png" group-title="衛視台",海峡卫视
+https://cdn.qd.je/163189/hxws2
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/内蒙古卫视.png" group-title="衛視台",内蒙古卫视
+http://180.165.58.191:4022/rtp/233.18.204.217:5140
+#EXTINF:-1 tvg-id="重温经典" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/北京重温经典.png" group-title="數字台",重温经典
+http://home.airengine.net:9003/udp/228.1.1.237:8002
+#EXTINF:-1 tvg-id="CHC家庭影院" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CHC家庭影院.png" group-title="數字台",CHC家庭影院
+http://180.165.58.191:4022/rtp/233.18.204.173:5140
+#EXTINF:-1 tvg-id="CHC家庭影院" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CHC家庭影院.png" group-title="數字台",CHC家庭影院
+http://pplee.vicp.net:4022/udp/233.18.204.173:5140
+#EXTINF:-1 tvg-id="CHC动作电影" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CHC动作电影.png" group-title="數字台",CHC动作电影
+http://180.165.58.191:4022/rtp/233.18.204.174:5140
+#EXTINF:-1 tvg-id="CHC影迷电影" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CHC影迷电影.png" group-title="數字台",CHC影迷电影
+http://180.165.58.191:4022/rtp/233.18.204.175:5140
+#EXTINF:-1 tvg-id="IPTV城市剧场" tvg-logo="https://gh-proxy.com/github.com/CKL1211/eric/blob/master/logo/%E6%B8%AF%E6%BE%B3%E5%8F%B0/IPTV城市剧场.png" group-title="數字台",IPTV城市剧场
+http://115.171.217.38:8888/rtp/225.1.8.227:4120
+#EXTINF:-1 tvg-id="五星体育" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/五星体育.png" group-title="數字台",五星体育
+http://pplee.vicp.net:4022/udp/233.18.204.58:5140
+#EXTINF:-1 tvg-id="武术世界" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/武术世界.png" group-title="數字台",武术世界
+http://www.frankgb.cn:4022/udp/239.49.0.205:8000
+#EXTINF:-1 tvg-id="动漫秀场" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/动漫秀场.png" group-title="數字台",动漫秀场
+http://180.165.58.191:4022/rtp/233.18.204.46:5140
+#EXTINF:-1 tvg-id="乐游" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/乐游.png" group-title="數字台",乐游
+http://180.165.58.191:4022/rtp/233.18.204.47:5140
+#EXTINF:-1 tvg-id="法治天地" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/法治天地.png" group-title="數字台",法治天地
+http://180.165.58.191:4022/rtp/233.18.204.49:5140
+#EXTINF:-1 tvg-id="金色学堂" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/金色学堂.png" group-title="數字台",金色学堂
+http://180.165.58.191:4022/rtp/233.18.204.66:5140
+#EXTINF:-1 tvg-id="生活时尚" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/生活时尚.png" group-title="數字台",生活时尚
+http://180.165.58.191:4022/rtp/233.18.204.45:5140

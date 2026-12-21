@@ -1,7 +1,13 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="2026-12-13 05:20:57" tvg-logo="https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/tg.jpg" group-title="列表更新时间",2026-12-13 05:20:57
+#EXTINF:-1 tvg-name="2026-12-21 11:20:32" tvg-logo="https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/tg.jpg" group-title="列表更新时间",2026-12-21 11:20:32
 https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/time/time.mp4
 #EXTINF:-1 tvg-name="4K60PSDR-H264-AAC测试" tvg-logo="https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/tg.jpg" group-title="4K频道",4K60PSDR-H264-AAC测试
 https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/sdr4kvideo/playlist.m3u8
 #EXTINF:-1 tvg-name="4K60PHLG-HEVC-EAC3测试" tvg-logo="https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/tg.jpg" group-title="4K频道",4K60PHLG-HEVC-EAC3测试
 https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/hlg4kvideo/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i0.hdslb.com/bfs/live-key-frame/keyframe12211120000026560361klc54s.jpg" group-title="萌宠", 三层智能猫窝(超广角镜头)
+https://lunbo.ottiptv.cc/bilibili/26560361
+#EXTINF:-1 tvg-logo="https://i0.hdslb.com/bfs/live-key-frame/keyframe12211120001814402296b6wli3.jpg" group-title="电子榨菜", 小狐本地AI直播验证机器学习
+https://lunbo.ottiptv.cc/bilibili/1814402296
+#EXTINF:-1 tvg-logo="https://i0.hdslb.com/bfs/live-key-frame/keyframe12211115001817645448yj8qwh.jpg" group-title="电子榨菜", 电子蛐蛐
+https://lunbo.ottiptv.cc/bilibili/1817645448
