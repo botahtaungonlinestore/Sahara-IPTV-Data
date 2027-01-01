@@ -6,13 +6,25 @@ https://streaming.meteonews.net/hls/stream.m3u8
 https://directes-tv-int.3catdirectes.cat/live-content/beauties-hls/master.m3u8
 #EXTINF:-1 tvg-id="FoxWeather.us@SD" tvg-name="Fox Weather" tvg-country="US" tvg-language="English" group-title="United States",Fox Weather
 https://247wlive.foxweather.com/stream/index.m3u8
+#EXTINF:-1 tvg-id="CNMNoticias.ar@HD" tvg-name="CNM Noticias" tvg-country="AR" tvg-language="Spanish" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipOfjOsgYjfzWaarTq3FyCax0aSsjE5ThltqqmLcb3Li79VQB_5BMcuUFuW9hebT1B2ikiMuaoZ_Q-bGYY-bTxmRd_ArkfNbSz5PvfKtD4qBVJz5Ty5YrRCotTiEKP4KMR9R8KJJFc1mcwtQ3KToS6CdBz5bqz44rEqkMR6it-pfAM3ghJvT1Y_lISvom-/s1600/Sin%20t%C3%ADtulo-1.png" group-title="Argentina" x-tier="community" x-status="verified" x-quality="720p",CNM Noticias
+https://vivo.solumedia.com:19360/moreno953/moreno953.m3u8
 #EXTINF:-1 tvg-id="News24Weather.au@SD" tvg-name="News24 Weather" tvg-country="AU" tvg-language="English" tvg-logo="https://i.imgur.com/HkBec1e.png" group-title="Australia" x-tier="community" x-status="verified" x-quality="sd",News24 Weather
 https://skynewsau-live-premium.akamaized.net/hls/live/2105305/skynewsweather/live_540p.m3u8
+#EXTINF:-1 tvg-id="WeatherSpy.au@SD" tvg-name="WeatherSpy" tvg-country="AU" tvg-language="English" tvg-logo="https://i.imgur.com/GTxN2nH.png" group-title="Australia" x-tier="community" x-status="verified" x-quality="720p",WeatherSpy
+https://jukin-weatherspy-2-au.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="WeatherSpy.in@SD" tvg-name="WeatherSpy" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://i.imgur.com/KIEKOt1.png" group-title="India" x-tier="community" x-status="verified" x-quality="720p",WeatherSpy
+https://jukin-weatherspy-2-in.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Weathernews.jp@SD" tvg-name="Weathernews" tvg-country="JP" tvg-language="Japanese" tvg-logo="https://i.imgur.com/A8uRSTS.png" group-title="Japan" x-tier="community" x-status="verified" x-quality="720p",Weathernews
 https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
+#EXTINF:-1 tvg-id="WeatherSpy.mx@SD" tvg-name="WeatherSpy" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/KIEKOt1.png" group-title="Mexico" x-tier="community" x-status="verified" x-quality="720p",WeatherSpy
+https://jukin-weatherspy-2-mx.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="AccuWeatherNOW.us@SD" tvg-name="AccuWeather NOW" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/M8wbVYK.png" group-title="United States" x-tier="community" x-status="verified" x-quality="1080p",AccuWeather NOW
 https://d1gldweznovt26.cloudfront.net/Accuweather.m3u8
 #EXTINF:-1 tvg-id="NorCastWeather.us@HD" tvg-name="NorCast Weather" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/AfjoZgo.png" group-title="United States" x-tier="community" x-status="verified" x-quality="1080p",NorCast Weather
 https://norcast-weather.streamology.live/api/v1/streams/c1b5b114698e1ad4687153c4402d5ef0/live.m3u8
+#EXTINF:-1 tvg-id="TheWeatherChannel.us@SD" tvg-name="The Weather Channel" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/PIaNjfa.png" group-title="United States" x-tier="community" x-status="verified" x-quality="1080p",The Weather Channel
+https://twcprod-live.twc-tv.com/v1/manifest/b4d4d63a49309cc5140171fb2e92485c31be1e9e/DSP_6228e4760505741a116f1ba2_twcprod-live/6bf09ce5-366b-463c-b67e-c4b799f73c3f/4.m3u8
+#EXTINF:-1 tvg-id="WeatherNation.us@SD" tvg-name="WeatherNation" tvg-country="US" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/WeatherNation_Logo.svg/960px-WeatherNation_Logo.svg.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",WeatherNation
+https://d2ferbiwcx1539.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8zd06wicndthf-ssai-prd/WNNationalSamsung/WNNationalSamsung.m3u8
 #EXTINF:-1 tvg-id="WeatherSpy.us@SD" tvg-name="WeatherSpy" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/yHUUIIz.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",WeatherSpy
 https://d12gab6t5iutxf.cloudfront.net/playlist.m3u8

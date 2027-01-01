@@ -144,7 +144,7 @@ https://pb-yu0ylzo7vk8v4.akamaized.net/Cheaters_SONO39.m3u8
 https://wurlcheddar.global.transmit.live/hls/689ceac9301c34d3919676f3/v1/Cheddar/samsung_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="CineRomantico.us@SD",Cine Romantico (720p)
 https://d1si3n1st4nkgb.cloudfront.net/10502/88886011/hls/master.m3u8?ads.xumo_channelId=88886011
-#EXTINF:-1 tvg-id="Circle.us@SD",Circle (1080p)
+#EXTINF:-1 tvg-id="CircleCountry.us@SD",Circle Country (1080p)
 https://circle-samsung.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Clarity4K.us@SD",Clarity 4K (2160p) [Geo-blocked]
 https://pb-qyrvophnifz47.akamaized.net/Clarity_4K.m3u8
@@ -184,8 +184,6 @@ https://d1d726ny1vain2.cloudfront.net/playlist.m3u8
 https://pb-z02izgi68rhao.akamaized.net/Dance_Moms.m3u8
 #EXTINF:-1 tvg-id="DangerTV.us@SD",DangerTV (720p)
 https://dk0n7jh428tzj.cloudfront.net/v1/dangertv/samsungheadend_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-id="Dateline247.us@SD",Dateline 24/7 (1080p) [Geo-blocked]
-https://pb-cpf6bqkmt2btj.akamaized.net/master.m3u8
 #EXTINF:-1 tvg-id="DealorNoDeal.us@SD",Deal or No Deal (1080p) [Geo-blocked]
 https://pb-gnznqq6l66wre.akamaized.net/Deal_or_No_Deal.m3u8
 #EXTINF:-1 tvg-id="",Deal Zone (720p) [Geo-blocked]
@@ -440,7 +438,7 @@ https://d21vn5eki5qsdi.cloudfront.net/playlist.m3u8
 https://dzz957bqk62e8.cloudfront.net/NASCAR.m3u8
 #EXTINF:-1 tvg-id="",National Lampoon (1080p) [Geo-blocked]
 https://pb-4l6m6c7pca5dy.akamaized.net/playlist.m3u8
-#EXTINF:-1 tvg-id="NBCLX.us@SD",NBC LX Home (1080p)
+#EXTINF:-1 tvg-id="NBCLXHome.us@HD",NBC LX Home (1080p)
 https://dn7vkzd5khpp3.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="NBCNewsNOW.us@SD",NBC News NOW (1080p) [Geo-blocked]
 https://pb-o6czxr182vtiv.akamaized.net/master.m3u8
@@ -638,8 +636,6 @@ https://pb-yxy31pwnm3mp2.akamaized.net/v1/aenetworks_tinyhousenation_1/samsunghe
 https://pb-ryciga1q62u8o.akamaized.net/TMZ.m3u8
 #EXTINF:-1 tvg-id="",TNA Wrestling (1080p)
 https://dpltey7dr5q2g.cloudfront.net/TNA_Wrestling.m3u8
-#EXTINF:-1 tvg-id="TODAYAllDay.us@SD",TODAY All Day (1080p)
-https://d37kx062o4ii0p.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="",Tony Robbins (1080p) [Geo-blocked]
 https://pb-qon3pgefgm0aj.akamaized.net/playlist.m3u8
 #EXTINF:-1 tvg-id="ToonGoggles.us@SD",Toon Goggles (720p)

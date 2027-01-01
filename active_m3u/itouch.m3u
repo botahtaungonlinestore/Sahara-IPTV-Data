@@ -1,12 +1,14 @@
 #EXTM3U
 #EXTINF:-1,tvg-id="广东珠江" tvg-name="广东珠江" tvg-logo="https://epg.112114.xyz/logo/广东珠江.png" group-title="广东",广东珠江
 https://live.goodiptv.club/api/itouch.php?id=1183
+#EXTINF:-1,tvg-id="广东新闻" tvg-name="广东新闻" tvg-logo="https://epg.112114.xyz/logo/广东新闻.png" group-title="广东",广东新闻
+https://live.goodiptv.club/api/itouch.php?id=1186
 #EXTINF:-1,tvg-id="广东民生" tvg-name="广东民生" tvg-logo="https://epg.112114.xyz/logo/广东民生.png" group-title="广东",广东民生
 https://live.goodiptv.club/api/itouch.php?id=1185
 #EXTINF:-1,tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://epg.112114.xyz/logo/广东卫视.png" group-title="卫视",广东卫视
 https://live.goodiptv.club/api/itouch.php?id=1182
-#EXTINF:-1,tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="https://epg.112114.xyz/logo/大湾区卫视.png" group-title="卫视",大湾区卫视
-https://live.goodiptv.club/api/itouch.php?id=1197
+#EXTINF:-1,tvg-id="广东4K超高清" tvg-name="广东4K超高清" tvg-logo="https://epg.112114.xyz/logo/广东4K.png" group-title="广东",广东4K超高清
+https://live.goodiptv.club/api/itouch.php?id=1198
 #EXTINF:-1,tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://epg.112114.xyz/logo/广东体育.png" group-title="广东",广东体育
 https://live.goodiptv.club/api/itouch.php?id=1184
 #EXTINF:-1,tvg-id="广东影视" tvg-name="广东影视" tvg-logo="https://epg.112114.xyz/logo/广东影视.png" group-title="广东",广东影视
@@ -19,6 +21,8 @@ https://live.goodiptv.club/api/itouch.php?id=1191
 https://live.goodiptv.club/api/itouch.php?id=1196
 #EXTINF:-1,tvg-id="广东少儿" tvg-name="广东少儿" tvg-logo="https://epg.112114.xyz/logo/广东少儿.png" group-title="广东",广东少儿
 https://live.goodiptv.club/api/itouch.php?id=1200
+#EXTINF:-1,tvg-id="广东移动" tvg-name="广东移动" tvg-logo="https://epg.112114.xyz/logo/广东移动.png" group-title="广东",广东移动
+https://live.goodiptv.club/api/itouch.php?id=2463
 #EXTINF:-1,tvg-id="GRTN文化频道" tvg-name="GRTN文化频道" tvg-logo="https://epg.112114.xyz/logo/GRTN文化.png" group-title="其他",GRTN文化频道
 https://live.goodiptv.club/api/itouch.php?id=2511
 #EXTINF:-1,tvg-id="河源综合" tvg-name="河源综合" tvg-logo="https://epg.112114.xyz/logo/河源综合.png" group-title="其他",河源综合
@@ -53,8 +57,6 @@ https://live.goodiptv.club/api/itouch.php?id=1207
 https://live.goodiptv.club/api/itouch.php?id=1210
 #EXTINF:-1,tvg-id="深圳电视台移动电视频道" tvg-name="深圳电视台移动电视频道" tvg-logo="https://epg.112114.xyz/logo/深圳电视台移动电视.png" group-title="其他",深圳电视台移动电视频道
 https://live.goodiptv.club/api/itouch.php?id=1217
-#EXTINF:-1,tvg-id="深圳电视台宜和购物频道" tvg-name="深圳电视台宜和购物频道" tvg-logo="https://epg.112114.xyz/logo/深圳电视台宜和购物.png" group-title="其他",深圳电视台宜和购物频道
-https://live.goodiptv.club/api/itouch.php?id=1219
 #EXTINF:-1,tvg-id="开平生活" tvg-name="开平生活" tvg-logo="https://epg.112114.xyz/logo/开平生活.png" group-title="其他",开平生活
 https://live.goodiptv.club/api/itouch.php?id=2406
 #EXTINF:-1,tvg-id="紫金台" tvg-name="紫金台" tvg-logo="https://epg.112114.xyz/logo/紫金台.png" group-title="其他",紫金台
